@@ -4045,7 +4045,7 @@ A Yes, terrible.
 3. How often do you use public transport?
 
 **2** 🎧 7.1 Listen to three people talking about transport. Which type of transport does each person prefer to use?
-1 Kazimierz ____ 2 Elise ____ 3 Aldo ____
+1 Kazimierz `____` 2 Elise `____` 3 Aldo `____`
 
 **3** Look at these sentences from the listening and match the words and phrases in **bold** to their meanings a–l.
 1. **Public transport** is good, but it gets very **crowded**.
@@ -4093,11 +4093,11 @@ l money that you pay for a journey
 > [Фото: обтекаемый скоростной поезд Maglev (Шанхай); схема — поезд над путём, магниты: magnet, guidance magnet, support magnet, track]
 
 **6** Read the article again and complete the sentences with one or two words.
-1. Maglev trains can float because ____ raise them up above the tracks.
-2. Because Maglev trains have no wheels, the journey is ____ and ____ than on other trains.
-3. Maglev trains cause less ____ than other trains because they don't burn fuel.
-4. At present it takes ____ to travel from Tokyo to Nagoya.
-5. The big disadvantage of Maglev trains is the high cost of building ____.
+1. Maglev trains can float because `____` raise them up above the tracks.
+2. Because Maglev trains have no wheels, the journey is `____` and `____` than on other trains.
+3. Maglev trains cause less `____` than other trains because they don't burn fuel.
+4. At present it takes `____` to travel from Tokyo to Nagoya.
+5. The big disadvantage of Maglev trains is the high cost of building `____`.
 
 **7a** Look at these three sentences from the article. Which ones make a strong prediction about the future? Which one makes a prediction which is less sure?
 1. Trains will go from Tokyo to Nagoya in 40 minutes.
@@ -4119,14 +4119,14 @@ l money that you pay for a journey
 > → Grammar Reference page 146 (см. ниже)
 
 **8** Complete the conversations with *will, won't, might* or *might not* and the verb in brackets.
-1. A The train looks very crowded. We ____ (get) seats.
-   B Don't worry. We ____ (have to) stand. I've already reserved seats.
-2. A How ____ you ____ (get) to the airport?
-   B I haven't decided yet. I ____ (take) a taxi or I ____ (go) by bus.
-3. A Do you think Martin ____ (come) to the meeting?
-   B Yes, but he's stuck in a traffic jam so he ____ probably ____ (arrive) late.
-4. A I've got two euros. I hope the bus fare ____ (cost) more than that.
-   B I'm not sure. It ____ (be) more. I'll pay the extra money if it is.
+1. A The train looks very crowded. We `____` (get) seats.
+   B Don't worry. We `____` (have to) stand. I've already reserved seats.
+2. A How `____` you `____` (get) to the airport?
+   B I haven't decided yet. I `____` (take) a taxi or I `____` (go) by bus.
+3. A Do you think Martin `____` (come) to the meeting?
+   B Yes, but he's stuck in a traffic jam so he `____` probably `____` (arrive) late.
+4. A I've got two euros. I hope the bus fare `____` (cost) more than that.
+   B I'm not sure. It `____` (be) more. I'll pay the extra money if it is.
 
 **9a** `TASK` Work in a group and look at these predictions about transport in the future. How likely are they to happen? When might they happen?
 1. People will go on holiday to space.
@@ -4203,21 +4203,21 @@ l money that you pay for a journey
 
 **9** 🎧 7.5 Complete the sentences from the podcast with the words from the box. Then listen and check your answers.
 `something` `everyone` `somewhere` `everywhere` `nobody` `anything` `everything`
-1. Manga cafés are a good choice if you're looking for ____ cheap to spend the night.
-2. Manga cafés are ____ in Japan.
-3. You have to try ____ once!
-4. I haven't seen ____ like this before!
-5. ____'s serving food – but if I need ____ to eat there are loads of vending machines.
-6. ____ leaves their shoes outside the room.
+1. Manga cafés are a good choice if you're looking for `____` cheap to spend the night.
+2. Manga cafés are `____` in Japan.
+3. You have to try `____` once!
+4. I haven't seen `____` like this before!
+5. `____'s` serving food – but if I need `____` to eat there are loads of vending machines.
+6. `____` leaves their shoes outside the room.
 
 **10** Study the sentences in exercise 9 and complete the rules in the Grammar focus box with the words *affirmative* and *negative*.
 
 > **GRAMMAR FOCUS — *something, anyone, everybody, nowhere*, etc.**
-> - We use *somebody/one, something, somewhere, everybody/one, everything, everywhere* in ¹ ____ sentences.
+> - We use *somebody/one, something, somewhere, everybody/one, everything, everywhere* in ¹ `____` sentences.
 >   *I need something to eat. Everyone leaves their shoes outside.*
-> - We use *anybody/one, anything, anywhere* in ² ____ sentences and questions.
+> - We use *anybody/one, anything, anywhere* in ² `____` sentences and questions.
 >   *I haven't seen anything like this before.* NOT ~~I've haven't seen nothing like this before.~~
-> - *Nothing, nowhere* and *nobody/one* have a negative meaning, but the verb is in the ³ ____ form.
+> - *Nothing, nowhere* and *nobody/one* have a negative meaning, but the verb is in the ³ `____` form.
 >   *Nobody's serving food.* NOT ~~Nobody's not serving food.~~
 > - After these pronouns we often use adjectives, e.g. *something new*, infinitives, e.g. *somewhere to stay*, and relative clauses, e.g. *someone who …*
 >
@@ -4234,11 +4234,11 @@ l money that you pay for a journey
 > **Where in the world am I?**
 >
 > **City 1** [Фото: велосипеды на мосту через канал, старые узкие дома вдоль воды]
-> I'm in a famous city, the capital of a European country. ¹ ____body goes around by bicycle. There are canals ² every____. It's ³ ____where where you can visit interesting museums. This is a great place for ⁴ some____ who likes eating pancakes.
+> I'm in a famous city, the capital of a European country. ¹ `____body` goes around by bicycle. There are canals ² `every____`. It's ³ `____where` where you can visit interesting museums. This is a great place for ⁴ `some____` who likes eating pancakes.
 > → Where am I?
 >
 > **City 2** [Фото: голубой американский автомобиль 1950-х на узкой улице со старыми колониальными домами]
-> I'm in a capital city. I can see 1950s cars ⁵ ____where. ⁶ Every____ knows how to dance salsa. It's ⁷ some____ where cigars and rum are made. In the past ⁸ ____body from the USA could travel here.
+> I'm in a capital city. I can see 1950s cars ⁵ `____where`. ⁶ `Every____` knows how to dance salsa. It's ⁷ `some____` where cigars and rum are made. In the past ⁸ `____body` from the USA could travel here.
 > → Where am I?
 
 **12b** Compare your ideas with a partner and check the answers on page 128.
@@ -4335,14 +4335,14 @@ b I'm *disappointed* because I want to explore.
 
 **9** Complete the sentences with the correct form of the adjectives in the box.
 `amaz-` `bor-` `confus-` `disappoint-` `embarrass-` `excit-` `frighten-` `relax-`
-1. I was so ____ when I forgot Eva's name! I went red.
-2. You were lost and it was dark. I can understand why you were ____.
-3. It was a very ____ race – we were jumping up and down.
-4. The lessons are always the same, so the students get rather ____.
-5. It was very ____ to lie next to the swimming pool and have a drink.
-6. Tim was ____ when he saw he only got 65% in the exam – he was expecting 75% or better.
-7. Her directions to the town were a bit ____. We couldn't understand if we had to turn left or right.
-8. Marie was ____ when her dog turned up at her house after six months away.
+1. I was so `____` when I forgot Eva's name! I went red.
+2. You were lost and it was dark. I can understand why you were `____`.
+3. It was a very `____` race – we were jumping up and down.
+4. The lessons are always the same, so the students get rather `____`.
+5. It was very `____` to lie next to the swimming pool and have a drink.
+6. Tim was `____` when he saw he only got 65% in the exam – he was expecting 75% or better.
+7. Her directions to the town were a bit `____`. We couldn't understand if we had to turn left or right.
+8. Marie was `____` when her dog turned up at her house after six months away.
 
 **10a** Write four sentences with *-ing* adjectives and four sentences with *-ed* adjectives.
 
@@ -4556,14 +4556,14 @@ g. By *2015 / 2050*, China will have almost half the world's metro lines.
 **5b** Complete the sentences with your own ideas.
 
 **6** 🎧 7.8 Complete this conversation at a hotel reception. Then listen and check your answers.
-A I'd ¹ ____ to check in, please. The name's Samson.
-B OK, Mr Samson, that's a single room for two nights. Could you ² ____ in the registration ³ ____, please?
-A Of course. Is Wi-Fi ⁴ ____ in the room?
-B Yes, but there's a small ⁵ ____ for it.
-A I see. And what time is ⁶ ____?
+A I'd ¹ `____` to check in, please. The name's Samson.
+B OK, Mr Samson, that's a single room for two nights. Could you ² `____` in the registration ³ `____`, please?
+A Of course. Is Wi-Fi ⁴ `____` in the room?
+B Yes, but there's a small ⁵ `____` for it.
+A I see. And what time is ⁶ `____`?
 B You have to leave your room by 11.00 a.m.
 A OK, great.
-B Room 604. I'll get ⁷ ____ to help you with your bags.
+B Room 604. I'll get ⁷ `____` to help you with your bags.
 
 ---
 
@@ -4591,11 +4591,11 @@ B Room 604. I'll get ⁷ ____ to help you with your bags.
 **1** Complete the sentences with the correct form of *will*.
 > People are searching for a greener form of air transport. Some experts think large balloons that can carry people, called 'airships', are a solution. Here are some recent predictions.
 > - Airships land and take off straight up from the ground so they ¹ *will carry* (example) people and things to places with no airports, like the Arctic.
-> - They are comfortable and quiet so airships ² ____ (be/probably) popular for luxury travel.
-> - Airships are very slow so planes ³ ____ (not disappear).
-> - Airships can carry things across short distances so ⁴ ____ (transport) cars across water, like ferries.
-> - Airships travel at 100 mph so it ⁵ ____ (take) a whole day to travel from New York to Los Angeles.
-> - They can only carry 12 people so trips ⁶ ____ (not be/probably) cheap.
+> - They are comfortable and quiet so airships ² `____` (be/probably) popular for luxury travel.
+> - Airships are very slow so planes ³ `____` (not disappear).
+> - Airships can carry things across short distances so ⁴ `____` (transport) cars across water, like ferries.
+> - Airships travel at 100 mph so it ⁵ `____` (take) a whole day to travel from New York to Los Angeles.
+> - They can only carry 12 people so trips ⁶ `____` (not be/probably) cheap.
 
 **2** Write the sentences with *might* or *might not*.
 1. we / use / flying cars one day (+) → *We might use flying cars one day.* (example)
@@ -4659,7 +4659,7 @@ B Room 604. I'll get ⁷ ____ to help you with your bags.
 8. We can't buy <u>a thing that's</u> big because we can't carry it home.
 
 **3** Complete the text with words starting with *some-, any-, no-* or *every-*.
-> The *Hans Brinker* is a hotel in Amsterdam for people who need ¹ *somewhere* (example) cheap to stay, but it's not a normal hotel. The owners of the *Hans Brinker* say that their hotel is the worst hotel in the world! In their funny advertisements they say there isn't ² ____thing/where good about their hotel: in the rooms there's ³ ____thing/where to eat or drink, or do; there's ⁴ ____where to put your clothes (apart from a small locker) and there's ⁵ ____one to deal with your problems at reception. But does every ⁶ ____ who goes there agree? No, they don't. Guests say that the place is fun and friendly, and it has a great, central location – you can travel ⁷ ____where in Amsterdam very easily. Most agree there's ⁸ ____thing like it.
+> The *Hans Brinker* is a hotel in Amsterdam for people who need ¹ *somewhere* (example) cheap to stay, but it's not a normal hotel. The owners of the *Hans Brinker* say that their hotel is the worst hotel in the world! In their funny advertisements they say there isn't ² `____thing`/where good about their hotel: in the rooms there's ³ `____thing`/where to eat or drink, or do; there's ⁴ `____where` to put your clothes (apart from a small locker) and there's ⁵ `____one` to deal with your problems at reception. But does every ⁶ `____` who goes there agree? No, they don't. Guests say that the place is fun and friendly, and it has a great, central location – you can travel ⁷ `____where` in Amsterdam very easily. Most agree there's ⁸ `____thing` like it.
 
 ---
 
@@ -4828,18 +4828,18 @@ C OK, so we'll …
 **2b** 🎧 8.1 Listen to the programme and check your answers.
 
 **3** 🎧 8.2 Listen to the last part of the programme again and complete the sentences.
-1. Computers will soon be ____ to scan our brains and put our thoughts into words.
-2. They ____ be able to understand the thoughts, though.
-3. People with speech problems ____ be able to communicate just by thinking.
+1. Computers will soon be `____` to scan our brains and put our thoughts into words.
+2. They `____` be able to understand the thoughts, though.
+3. People with speech problems `____` be able to communicate just by thinking.
 
 **4** Read the Grammar focus box and complete the rules with the words *present* and *future*.
 
 > **GRAMMAR FOCUS — ability (*can, be able to*)**
 > - We use *can* and *be able to* to say that we have the ability to do something (we know how to do it).
-> - For ability in the ¹ ____ we use *can* or *be able to* + infinitive.
+> - For ability in the ¹ `____` we use *can* or *be able to* + infinitive.
 >   *Bilingual children can speak two languages. The brain is able to repair itself.*
 >   Note: In the present, *can* is more common than *be able to*.
-> - For ability in the ² ____ we use *will/might* + *be able to* + infinitive.
+> - For ability in the ² `____` we use *will/might* + *be able to* + infinitive.
 >   *People will be able to search the internet just by thinking.*
 >   NOT ~~In the future, scientists can understand the brain better.~~
 >
@@ -4849,16 +4849,16 @@ C OK, so we'll …
 
 > **Computers and the human brain**
 >
-> Which is smarter: a computer or a human brain? Even today's simplest computers ¹ ____ solve maths and other problems much faster than humans. However, they ² ____ use imagination or come up with new ideas. But what about the future – will computers ever ³ ____ think creatively, like humans? Will they ever ⁴ ____ know what salt tastes like or what pain feels like? Some scientists doubt it. They say that even a hundred years from now, computers ⁵ ____ do this. Others say that science is full of surprises so we ⁶ ____ predict now what will happen in the distant future.
+> Which is smarter: a computer or a human brain? Even today's simplest computers ¹ `____` solve maths and other problems much faster than humans. However, they ² `____` use imagination or come up with new ideas. But what about the future – will computers ever ³ `____` think creatively, like humans? Will they ever ⁴ `____` know what salt tastes like or what pain feels like? Some scientists doubt it. They say that even a hundred years from now, computers ⁵ `____` do this. Others say that science is full of surprises so we ⁶ `____` predict now what will happen in the distant future.
 >
-> Meanwhile, neuroscientists are using computers to help them understand the human brain better. In a new $1.6 billion project, the Human Brain Project, scientists from several countries will work together to create the world's first computer model of the human brain. The 'computer brain' ⁷ ____ operate 1,000 times faster than today's computers, and scientists ⁸ ____ 'fly around' inside it and learn more about how the brain works. They also hope they ⁹ ____ discover more about brain illnesses, such as Alzheimer's. Scientists might even ¹⁰ ____ learn more about where our thoughts and emotions come from.
+> Meanwhile, neuroscientists are using computers to help them understand the human brain better. In a new $1.6 billion project, the Human Brain Project, scientists from several countries will work together to create the world's first computer model of the human brain. The 'computer brain' ⁷ `____` operate 1,000 times faster than today's computers, and scientists ⁸ `____` 'fly around' inside it and learn more about how the brain works. They also hope they ⁹ `____` discover more about brain illnesses, such as Alzheimer's. Scientists might even ¹⁰ `____` learn more about where our thoughts and emotions come from.
 
 **6** Complete the sentences with *can, can't* and *be able to* and your own ideas. Then compare your sentences with a partner.
 1. In my opinion, *men can read maps* better than women. (example)
-2. In general, women ____ better than men.
-3. Scientists might ____ one day.
-4. I won't ____ this year.
-5. I hope that ____ soon.
+2. In general, women `____` better than men.
+3. Scientists might `____` one day.
+4. I won't `____` this year.
+5. I hope that `____` soon.
 
 ### Vocabulary & Speaking — skills and abilities
 
@@ -5003,12 +5003,12 @@ In Shanghai …
 **8b** Work with a partner. Are any of the things above true in your country?
 
 **9** Complete the sentences about the education system in your country. Then compare your answers with a partner.
-1. Children ____ wear a school uniform.
-2. Students ____ use mobile phones in class.
-3. Parents ____ pay for school meals.
-4. All students ____ study English.
-5. Schools ____ offer classes in PE.
-6. Students ____ wear jewellery.
+1. Children `____` wear a school uniform.
+2. Students `____` use mobile phones in class.
+3. Parents `____` pay for school meals.
+4. All students `____` study English.
+5. Schools `____` offer classes in PE.
+6. Students `____` wear jewellery.
 
 **10a** `TASK` Work in a group. Write some rules for a perfect education system.
 *Students can use mobile phones and tablets for studying.*
@@ -5033,8 +5033,8 @@ In Shanghai …
 2. Why do you like it?
 
 **2a** 🎧 8.5 Listen and complete these sentences.
-1. They ____ when it started to snow.
-2. This ____ chocolate.
+1. They `____` when it started to snow.
+2. This `____` chocolate.
 
 **2b** 🎧 8.6 Read and listen to the information in the Unlock the code box about connected speech.
 
@@ -5046,12 +5046,12 @@ In Shanghai …
 >   *let's leave* sounds like *letsleave* /letsliːv/
 
 **2c** 🎧 8.7 Listen and write the words you hear.
-1. He likes the ____.
-2. You can't ____ in the house.
-3. It ____ house.
-4. I ____ because it ____.
-5. Be careful, ____.
-6. She ____ me presents.
+1. He likes the `____`.
+2. You can't `____` in the house.
+3. It `____` house.
+4. I `____` because it `____`.
+5. Be careful, `____`.
+6. She `____` me presents.
 
 > (Тексты треков 8.5 и 8.7 в книге не напечатаны — ИИ может продиктовать похожие фразы сам.)
 
@@ -5065,12 +5065,12 @@ a happiness · b blossom · c octopus · d tomorrow · e care · f snow · g pro
 **4b** 🎧 8.8 Listen again and check your answers.
 
 **5** 🎧 8.9 Listen and complete some sentences from the listening using between one and three words in each space.
-a. Then ¹ ____ I was ² ____ all the new words we'd learnt that day ³ ____.
-b. Snow – ⁴ ____ the quiet snow world. It's ⁵ ____ clean ⁶ ____ freezing weather.
-c. It's ⁷ ____ the first words that I ⁸ ____ in English.
-d. It seems ⁹ ____ possibilities leading to a bright future.
-e. ¹⁰ ____ short and simple word, but it ¹¹ ____.
-f. It ¹² ____ of young ¹³ ____ crisp, sunny spring mornings.
+a. Then ¹ `____` I was ² `____` all the new words we'd learnt that day ³ `____`.
+b. Snow – ⁴ `____` the quiet snow world. It's ⁵ `____` clean ⁶ `____` freezing weather.
+c. It's ⁷ `____` the first words that I ⁸ `____` in English.
+d. It seems ⁹ `____` possibilities leading to a bright future.
+e. ¹⁰ `____` short and simple word, but it ¹¹ `____`.
+f. It ¹² `____` of young ¹³ `____` crisp, sunny spring mornings.
 
 **6** Work in a group and discuss the questions.
 1. Which of the words in exercise 3 do you like best? Why?
@@ -5110,24 +5110,24 @@ f something going wrong
 
 **10** Complete the questionnaire with *do* or *make*.
 1. Do you find it easy to …?
-   - ____ friends
-   - ____ nothing
+   - `____` friends
+   - `____` nothing
 2. Have you ever …?
-   - ____ an interesting course
-   - ____ a big mistake
-   - ____ very well at something
-   - ____ a delicious meal
-   - ____ an exam
+   - `____` an interesting course
+   - `____` a big mistake
+   - `____` very well at something
+   - `____` a delicious meal
+   - `____` an exam
 3. Do you have to …?
-   - ____ lots of phone calls at work
-   - ____ homework after every class
+   - `____` lots of phone calls at work
+   - `____` homework after every class
 4. Do you know anyone who …?
-   - has ____ a lot of money
-   - can't ____ a decision
-   - ____ a job they love
+   - has `____` a lot of money
+   - can't `____` a decision
+   - `____` a job they love
 5. How much …?
-   - housework do you ____
-   - noise do your neighbours ____
+   - housework do you `____`
+   - noise do your neighbours `____`
 
 **11a** `TASK` Work in a group and take turns to ask each other the questions in exercise 10. Find out more information by asking questions with *when, why, who, how, what* and *where*.
 
@@ -5150,13 +5150,13 @@ f something going wrong
 **2** 🎧 8.11 Listen to three conversations and match each conversation to one of the pictures. What is the problem?
 
 **3** 🎧 8.12 Listen and complete the expressions.
-1. You're ____ up.
-2. Could you ____ that, please?
-3. Please could you speak ____?
-4. What does she ____ by 'the literature'?
-5. Sorry, I'm a bit ____.
-6. Sorry, what did you ____?
-7. It's too ____ in here.
+1. You're `____` up.
+2. Could you `____` that, please?
+3. Please could you speak `____`?
+4. What does she `____` by 'the literature'?
+5. Sorry, I'm a bit `____`.
+6. Sorry, what did you `____`?
+7. It's too `____` in here.
 
 **4a** Match the expressions in exercise 3 to these functions.
 a asking someone to repeat something
@@ -5168,11 +5168,11 @@ e explaining the problem
 **4b** Look at the audioscript on page 162–3 (см. Audioscripts → 8.11). Add the expressions in *italics* to the functions in exercise 4a.
 
 **5a** Work with a partner. Complete the two-line conversations with suitable expressions from the Language for speaking box. Sometimes more than one expression is possible.
-1. A ____ / B I said I'll arrive at 11.
-2. A ____ / B Sorry, I'm on the train.
-3. A ____ / B Never mind, I'll tell you later.
-4. A ____ / B I mean there's a small problem, but nothing serious.
-5. A ____ / B Yes, I'll explain everything when you get here.
+1. A `____` / B I said I'll arrive at 11.
+2. A `____` / B Sorry, I'm on the train.
+3. A `____` / B Never mind, I'll tell you later.
+4. A `____` / B I mean there's a small problem, but nothing serious.
+5. A `____` / B Yes, I'll explain everything when you get here.
 
 **5b** Practise saying the expressions and responses with your partner.
 
@@ -5205,8 +5205,8 @@ e explaining the problem
 
 > **Form A**
 > YOU SHOULD COMPLETE THIS FORM IF YOU ARE COMING TO THE UK AS A STUDENT VISITOR.
-> What is the main purpose of your visit to the UK? ____
-> How long do you intend to stay in the UK? ____
+> What is the main purpose of your visit to the UK? `____`
+> How long do you intend to stay in the UK? `____`
 > **PART 1: ABOUT YOU**
 > 1 **Title** · 2 **Given name(s)** · 3 **Family name** · 4 **Date of birth** (**dd/mm/yyyy**) · 5 **Sex** Put a cross ✗ in the relevant box: Male / Female · 6 **Place of birth** · 7 **Nationality** · 8 **Marital status?** Put a cross ✗ in the box: Single / Married / Divorced · 9 **Occupation**
 > **PART 2: YOUR CONTACT DETAILS**
@@ -5312,11 +5312,11 @@ e explaining the problem
 **1b** Work in a group. What fact do you find the most surprising? Do you know any other brain facts?
 
 **2a** Look at these rules for a language class. Write sentences with the same meaning using *have to/don't have to, can/can't* or *must/mustn't*.
-1. It's not necessary to buy the coursebook. → You ____ buy the coursebook.
-2. It's important to be in class by 10.00 a.m. → We ____ be in class by 10.00 a.m.
-3. It's OK to check vocabulary using your mobile phone. → You ____ check vocabulary using your mobile phone.
-4. Don't speak in your own language. Use English! → We ____ speak in our own language. We ____ use English.
-5. You decide if you want to bring a dictionary to class. It's not obligatory. → You ____ bring a dictionary to class.
+1. It's not necessary to buy the coursebook. → You `____` buy the coursebook.
+2. It's important to be in class by 10.00 a.m. → We `____` be in class by 10.00 a.m.
+3. It's OK to check vocabulary using your mobile phone. → You `____` check vocabulary using your mobile phone.
+4. Don't speak in your own language. Use English! → We `____` speak in our own language. We `____` use English.
+5. You decide if you want to bring a dictionary to class. It's not obligatory. → You `____` bring a dictionary to class.
 
 **2b** Work with a partner. Write some of the rules of your language class.
 
@@ -5334,7 +5334,7 @@ e explaining the problem
 **4a** Complete the text with words from the box.
 `degree` `do well in` `education` `grades` `maths` `qualifications` `take exams`
 
-> Scotland is part of the United Kingdom, but has a different ¹ ____ system from England. There are also differences between English and Scottish ² ____. In both countries, children ³ ____ at 16. In Scotland, pupils take National 4/5 Exams, normally in eight subjects including English and ⁴ ____. Children then study for one year to prepare for the next exams, called 'Highers'. Teenagers who ⁵ ____ their Highers and get good ⁶ ____ can start university in Scotland at 17. However, many students stay at school to do 'Advanced Highers'. This is essential if you want to do a ⁷ ____ at an English university.
+> Scotland is part of the United Kingdom, but has a different ¹ `____` system from England. There are also differences between English and Scottish ² `____`. In both countries, children ³ `____` at 16. In Scotland, pupils take National 4/5 Exams, normally in eight subjects including English and ⁴ `____`. Children then study for one year to prepare for the next exams, called 'Highers'. Teenagers who ⁵ `____` their Highers and get good ⁶ `____` can start university in Scotland at 17. However, many students stay at school to do 'Advanced Highers'. This is essential if you want to do a ⁷ `____` at an English university.
 
 **4b** Work with a partner. Tell your partner about school exams in your country.
 
@@ -5378,11 +5378,11 @@ We use *can* and *be able to* to say that something is or isn't possible or to t
 
 **1** Complete the sentences about ability or possibility in the future.
 1. They can't fix the TV today, but they *will be able to* fix it tomorrow. (definite) (example)
-2. It's too dark to read the map now, but we ____ read it in the morning. (definite)
-3. I can't speak Polish now, but I ____ in the future. (possible)
-4. Stefan can take care of me now, but he ____ take care of me when I'm 90. (possible)
-5. We can't help you now, but we ____ later. (definite)
-6. I can remember the dates now, but I ____ remember them in the test. (possible)
+2. It's too dark to read the map now, but we `____` read it in the morning. (definite)
+3. I can't speak Polish now, but I `____` in the future. (possible)
+4. Stefan can take care of me now, but he `____` take care of me when I'm 90. (possible)
+5. We can't help you now, but we `____` later. (definite)
+6. I can remember the dates now, but I `____` remember them in the test. (possible)
 
 **2** Write sentences about present or future ability. Use *can* where possible.
 1. you / remember any good jokes ? → *Can you remember any good jokes?* (example)
@@ -5394,9 +5394,9 @@ We use *can* and *be able to* to say that something is or isn't possible or to t
 
 **3** Complete the interview with a scientist, Dr Evans, about brain science. Use *can/can't* or *will/won't be able to*.
 > **Interviewer** ¹ *Will scientists be able to* (scientists) understand how the human brain works one day? (example)
-> **Dr Evans** Well, we already know that our thoughts follow tiny paths in our brain. Scientists probably ² ____ explore them all, but they ³ ____ understand some things already. For example, they know all our brains have different paths. We ⁴ ____ see paths in men's brains that are different in female brains. This means we ⁵ ____ predict people's decisions.
-> **Interviewer** ⁶ ____ (I) read other people's thoughts in the future, without talking?
-> **Dr Evans** Well, a machine already exists that ⁷ ____ predict a simple decision 20 seconds before a person makes it. Also, it ⁸ ____ tell us the word a person is thinking of. But in the future I think it probably ⁹ ____ understand human thoughts in much detail.
+> **Dr Evans** Well, we already know that our thoughts follow tiny paths in our brain. Scientists probably ² `____` explore them all, but they ³ `____` understand some things already. For example, they know all our brains have different paths. We ⁴ `____` see paths in men's brains that are different in female brains. This means we ⁵ `____` predict people's decisions.
+> **Interviewer** ⁶ `____` (I) read other people's thoughts in the future, without talking?
+> **Dr Evans** Well, a machine already exists that ⁷ `____` predict a simple decision 20 seconds before a person makes it. Also, it ⁸ `____` tell us the word a person is thinking of. But in the future I think it probably ⁹ `____` understand human thoughts in much detail.
 
 ### 8.2 Obligation, necessity and permission (*must, have to, can*)
 
@@ -5428,21 +5428,21 @@ We use *can* to talk about permission.
 
 **1** Complete the information about Montessori schools. Use *can, have to, don't have to* or *mustn't*.
 1. Children *can* learn anything they want: to put on clothes, to prepare food, etc. (example)
-2. They ____ do any class tests, because they learn at different speeds.
-3. Children ____ learn to read or do maths when they are ready, not at a certain age.
-4. The teachers ____ shout or even speak angrily.
-5. Teachers ____ teach all the time because the children usually learn by themselves.
-6. Children ____ ask an adult for things because the cupboards are close to the floor.
-7. The students ____ study for a minimum of three hours in the morning, with no break.
-8. Children ____ have a timetable because they choose what they do and when.
+2. They `____` do any class tests, because they learn at different speeds.
+3. Children `____` learn to read or do maths when they are ready, not at a certain age.
+4. The teachers `____` shout or even speak angrily.
+5. Teachers `____` teach all the time because the children usually learn by themselves.
+6. Children `____` ask an adult for things because the cupboards are close to the floor.
+7. The students `____` study for a minimum of three hours in the morning, with no break.
+8. Children `____` have a timetable because they choose what they do and when.
 
 **2** Complete the second sentence so it has a similar meaning to the first, using *can/can't, (don't) have to* or *must/mustn't*.
 1. Don't work too hard! → You *mustn't* work too hard. (example)
-2. Homework days are Monday, Wednesday and Friday. → Students ____ do homework on Tuesday and Thursday.
-3. Always take off your coats in class, children. → The children ____ take off their coats in class.
-4. It's necessary to have a degree before you can do a Bachelor's. → Bachelors' students ____ have a degree.
-5. Older students are welcome at our university. → Older students ____ come to our university.
-6. We do not accept PhD applications after June. → You ____ apply for a PhD after June.
+2. Homework days are Monday, Wednesday and Friday. → Students `____` do homework on Tuesday and Thursday.
+3. Always take off your coats in class, children. → The children `____` take off their coats in class.
+4. It's necessary to have a degree before you can do a Bachelor's. → Bachelors' students `____` have a degree.
+5. Older students are welcome at our university. → Older students `____` come to our university.
+6. We do not accept PhD applications after June. → You `____` apply for a PhD after June.
 
 **3** Write the sentences and questions about obligation, necessity and permission.
 1. I / remember to give Mr Simons a card → *I must remember to give Mr Simons a card.* (example)
@@ -5659,16 +5659,16 @@ e Reasons for shaking hands
 
 > **The handshake**
 >
-> **1** ____
+> **1** `____`
 > The handshake goes right back to the 5th century BC. A common theory is that it started as a sign of peace. Men put their right hand forward towards another man and opened it to show they were not holding a knife or other weapon. The men then joined hands and shook them up and down to prove that there were no weapons hiding in their sleeves.
 >
-> **2** ____
+> **2** `____`
 > This action, which began as a simple message of peace, is now used in many situations: we do it when we meet new people and, when we greet friends and colleagues. We do it when we congratulate people – at a graduation ceremony, for example – or when we make friends again after an argument. We do it when we make a business deal. Sports people do it before and after matches. But the message of a handshake is always the same: 'I trust and respect you and we are equal.'
 >
-> **3** ____
+> **3** `____`
 > Handshakes are different around the world. If you plan to do business abroad, you will need to learn the right way to shake hands. If you get it wrong, you might give a bad **impression**. In most western cultures, a strong handshake shows you are confident. If you shake another person's hand lightly and loosely, they will think you are weak, shy or just not interested. Other cultures, however, prefer a gentle handshake. In China or Turkey, for example, if your handshake is too tight and strong, you will seem rude.
 >
-> **4** ____
+> **4** `____`
 > In recent years, the handshake has become less popular in some countries because people worry they might catch **germs** if they shake somebody's hand. A recent study in the USA showed that 40% of the population preferred not to shake hands. Many are choosing a 'safe shake' like touching elbows or bumping fists.
 >
 > ▪ **impression** — feelings or thoughts you have about somebody or something
@@ -5690,11 +5690,11 @@ e Reasons for shaking hands
 **7** Read the Grammar focus box and complete the rules with the words *might, present simple, first* and *result*.
 
 > **GRAMMAR FOCUS — *if* + present simple + *will/won't/might***
-> - We use *if* + ¹ ____ tense to talk about a possible action or situation and we use *will, won't* or *might* to talk about the ² ____ of the action or situation.
+> - We use *if* + ¹ `____` tense to talk about a possible action or situation and we use *will, won't* or *might* to talk about the ² `____` of the action or situation.
 >   *If your handshake is too strong, you will seem rude.*
 >   *… they might catch an illness if they shake someone's hand.*
-> - The *if* clause can come first or second. If it comes ³ ____, we put a comma after it.
-> - If we are not certain about the result, we can use ⁴ ____ instead of *will/won't*.
+> - The *if* clause can come first or second. If it comes ³ `____`, we put a comma after it.
+> - If we are not certain about the result, we can use ⁴ `____` instead of *will/won't*.
 >
 > → Grammar Reference page 150 (см. ниже)
 
@@ -5704,10 +5704,10 @@ e Reasons for shaking hands
 > On today's programme, health expert Dr Klaus talks about the health risks of shaking hands and recommends that we greet each other with a fist bump instead.
 >
 > **Tweets**
-> - I've got a better solution. Wash your hands! If you ¹ ____ (keep) your hands clean, you ² ____ (not pass) on germs.
-> - How ridiculous! People ³ ____ (think) you are unfriendly if you ⁴ ____ (refuse) a handshake. Anyway, what's so terrible about getting a cold? If you ⁵ ____ (get) a cold, it ⁶ ____ (not be) the end of the world.
-> - Handshaking is fine. (Trust me, I'm a doctor …) If you ⁷ ____ (not touch) your eyes and nose after a handshake, you very probably ⁸ ____ (not get) ill.
-> - Bumping fists! Seriously? In my country, you ⁹ ____ (look) very silly if you ¹⁰ ____ (do) this.
+> - I've got a better solution. Wash your hands! If you ¹ `____` (keep) your hands clean, you ² `____` (not pass) on germs.
+> - How ridiculous! People ³ `____` (think) you are unfriendly if you ⁴ `____` (refuse) a handshake. Anyway, what's so terrible about getting a cold? If you ⁵ `____` (get) a cold, it ⁶ `____` (not be) the end of the world.
+> - Handshaking is fine. (Trust me, I'm a doctor …) If you ⁷ `____` (not touch) your eyes and nose after a handshake, you very probably ⁸ `____` (not get) ill.
+> - Bumping fists! Seriously? In my country, you ⁹ `____` (look) very silly if you ¹⁰ `____` (do) this.
 
 **9** Which of the tweets do you agree with? Why?
 
@@ -5755,12 +5755,12 @@ e Reasons for shaking hands
 4. mental health
 
 **4b** Complete the sentences with the words in exercise 4a.
-1. In today's world of escalators and cars we are not as ____ as we were before.
-2. I would like to have a healthier ____ and eat more ____, but I love ____.
-3. Swimming is a great way to improve your ____.
-4. If I don't get enough sunlight, I feel a bit ____.
-5. Last winter she had a long ____.
-6. After work, I like to ____ in front of the TV.
+1. In today's world of escalators and cars we are not as `____` as we were before.
+2. I would like to have a healthier `____` and eat more `____`, but I love `____`.
+3. Swimming is a great way to improve your `____`.
+4. If I don't get enough sunlight, I feel a bit `____`.
+5. Last winter she had a long `____`.
+6. After work, I like to `____` in front of the TV.
 
 **PRONUNCIATION — *eat* and *bread***
 
@@ -5837,12 +5837,12 @@ c *I'll get back to you as soon as I know.*
 > → Grammar Reference page 151 (см. ниже)
 
 **12** Complete the conversations with the correct form (present simple or *will*) of the verbs in brackets.
-1. A Come on. Let's book this course before I ____ (change) my mind about it.
-   B I promise you, you ____ (enjoy) it when you ____ (get) there.
-2. A Do you think we ____ (do) warm-up exercises before we ____ (start)?
-   B Definitely. If we ____ (not do) any, our muscles ____ (hurt) later.
-3. A I like this Paleo Diet. I think I ____ (continue) with it after the course ____ (finish).
-   B I'm bored with it. As soon as I ____ (leave) here, I'm going to have a big plate of chips.
+1. A Come on. Let's book this course before I `____` (change) my mind about it.
+   B I promise you, you `____` (enjoy) it when you `____` (get) there.
+2. A Do you think we `____` (do) warm-up exercises before we `____` (start)?
+   B Definitely. If we `____` (not do) any, our muscles `____` (hurt) later.
+3. A I like this Paleo Diet. I think I `____` (continue) with it after the course `____` (finish).
+   B I'm bored with it. As soon as I `____` (leave) here, I'm going to have a big plate of chips.
 
 **13** `TASK` Complete the sentences and make them true for you. Then discuss your answers in a group.
 1. Before I get too old …
@@ -5874,7 +5874,7 @@ c *I'll get back to you as soon as I know.*
 **2a** Read the introduction to a radio programme about social media. Complete the gaps with the correct form of the words in the box.
 `worry` `depend` `consist` `work`
 
-> Ilaria di Genaro is a freelance professional photographer. She's ¹ ____ for newspapers from all around the world and she ² ____ on social media for her job. Last year she started to ³ ____ about spending too much time on it. She realized that her average day ⁴ ____ of checking social media sites up to twelve times an hour.
+> Ilaria di Genaro is a freelance professional photographer. She's ¹ `____` for newspapers from all around the world and she ² `____` on social media for her job. Last year she started to ³ `____` about spending too much time on it. She realized that her average day ⁴ `____` of checking social media sites up to twelve times an hour.
 
 **2b** 🎧 9.5 Listen and check your answers.
 
@@ -5885,10 +5885,10 @@ c *I'll get back to you as soon as I know.*
 
 **3b** 🎧 9.6 Listen to the second part of the interview with Ilaria. Match the sequencing words in the box to sentences a–d.
 `then` `firstly` `finally` `next`
-a ____ she looked at how she used social media.
-b ____ she thought she had to do something about it.
-c ____ she tried a special app to help her.
-d ____ she decided to give money to charity every time she looked at Facebook or LinkedIn.
+a `____` she looked at how she used social media.
+b `____` she thought she had to do something about it.
+c `____` she tried a special app to help her.
+d `____` she decided to give money to charity every time she looked at Facebook or LinkedIn.
 
 **4** Imagine you want to give up social media. Which three methods that Ilaria tried do you think are easiest and why? Compare your answers with your partner.
 
@@ -5905,10 +5905,10 @@ d ____ she decided to give money to charity every time she looked at Facebook or
 ### Vocabulary & Speaking — verbs and prepositions
 
 **7a** Complete the sentences from the programme with a suitable preposition.
-1. I work ____ myself.
-2. I depended ____ social media.
-3. I really believed ____ my ability to just stop.
-4. Finally, I thought ____ a good idea.
+1. I work `____` myself.
+2. I depended `____` social media.
+3. I really believed `____` my ability to just stop.
+4. Finally, I thought `____` a good idea.
 
 **7b** Read the information in the Vocabulary focus box about verbs and prepositions.
 
@@ -5919,24 +5919,24 @@ d ____ she decided to give money to charity every time she looked at Facebook or
 
 **8** Complete the sentences using the correct form of the verbs in the box.
 `believe` `belong` `consist` `depend` `dream` `happen` `think` `work`
-1. I don't ____ in the health benefits of taking exercise.
-2. It's not a good idea to ____ of the future all the time.
-3. I've ____ for six different companies in my life.
-4. Your diet should ____ of proteins, carbohydrates and plenty of fruit and vegetables.
-5. Your success in life does not ____ on other people, but on just you.
-6. You must always look after things that ____ to other people.
-7. Sometimes it's difficult to ____ of the right word in English.
-8. If something good ____ to me, it's because I deserve it.
+1. I don't `____` in the health benefits of taking exercise.
+2. It's not a good idea to `____` of the future all the time.
+3. I've `____` for six different companies in my life.
+4. Your diet should `____` of proteins, carbohydrates and plenty of fruit and vegetables.
+5. Your success in life does not `____` on other people, but on just you.
+6. You must always look after things that `____` to other people.
+7. Sometimes it's difficult to `____` of the right word in English.
+8. If something good `____` to me, it's because I deserve it.
 
 **9a** Add the verbs and prepositions from exercise 8 to the table.
 
 | Verbs | Prepositions |
 |---|---|
-| belong, happen | ¹ ____ |
-| believe | ² ____ |
-| consist, ³ ____, ⁴ ____ | of |
-| depend | ⁵ ____ |
-| work | ⁶ ____ |
+| belong, happen | ¹ `____` |
+| believe | ² `____` |
+| consist, ³ `____`, ⁴ `____` | of |
+| depend | ⁵ `____` |
+| work | ⁶ `____` |
 
 **9b** Discuss the sentences in exercise 8 with your partner. Do you agree? Why/Why not?
 
@@ -6169,20 +6169,20 @@ d I'll try to do that **if** I can find the time to cook more.
 **2b** Use words from exercise 2a to complete the information about gestures in Spain. Use one of the words twice.
 
 > **Gestures in Spain**
-> In Spain, people normally greet friends with a kiss on the ¹ ____, but in formal situations people shake ² ____.
-> If you agree, you nod your ³ ____, but if you disagree, you shake it from side to side and you can make a 'click' noise with your ⁴ ____.
-> To show something is expensive or that someone has a lot of money, you rub your fingers and ⁵ ____ together.
-> As in many other countries, in Spain it's rude to put your ⁶ ____ on the table during a meal. If you're in a restaurant and you want the waiter to bring the bill, you lift your ⁷ ____ and pretend to sign in the air.
+> In Spain, people normally greet friends with a kiss on the ¹ `____`, but in formal situations people shake ² `____`.
+> If you agree, you nod your ³ `____`, but if you disagree, you shake it from side to side and you can make a 'click' noise with your ⁴ `____`.
+> To show something is expensive or that someone has a lot of money, you rub your fingers and ⁵ `____` together.
+> As in many other countries, in Spain it's rude to put your ⁶ `____` on the table during a meal. If you're in a restaurant and you want the waiter to bring the bill, you lift your ⁷ `____` and pretend to sign in the air.
 
 **2c** Work in a group. What gestures are used in your country? Write a short guide about gestures for visitors to your country.
 
 **3a** Complete these phrases about health and fitness.
-1. gentle e____ (noun)
-2. s____ levels (noun)
-3. junk f____ (noun)
-4. k____ fit (verb)
-5. n____ food (adjective)
-6. h____ diet (adjective)
+1. gentle `e____` (noun)
+2. `s____` levels (noun)
+3. junk `f____` (noun)
+4. `k____` fit (verb)
+5. `n____` food (adjective)
+6. `h____` diet (adjective)
 
 **3b** Write three sentences about yourself using phrases from exercise 3a. Then compare your sentences with a partner.
 
@@ -6257,13 +6257,13 @@ The structure *if* + present tense + *will* is often called 'the first condition
 7. Stephen / meet / me at the airport / I / ask him
 
 **3** Complete the sentences with *will, won't, don't, might (not)*, or (–).
-1. If you ____ smile at someone on a train, they might talk to you.
-2. If you ____ talk to people, you definitely ____ make any friends.
-3. If you ____ come to dinner, I ____ introduce you to Edward, I promise.
-4. You ____ know what to do if you ____ ask.
-5. My auntie ____ be really, really happy if I ____ call her on her birthday.
-6. I have a good idea. If you ____ wear something green, we ____ recognize you!
-7. She ____ come to the party if her ex-boyfriend is there.
+1. If you `____` smile at someone on a train, they might talk to you.
+2. If you `____` talk to people, you definitely `____` make any friends.
+3. If you `____` come to dinner, I `____` introduce you to Edward, I promise.
+4. You `____` know what to do if you `____` ask.
+5. My auntie `____` be really, really happy if I `____` call her on her birthday.
+6. I have a good idea. If you `____` wear something green, we `____` recognize you!
+7. She `____` come to the party if her ex-boyfriend is there.
 
 ### 9.2 Present tenses in future time clauses
 
@@ -6291,7 +6291,7 @@ The structure *if* + present tense + *will* is often called 'the first condition
 7. It'll be dark soon. We'll have to return to camp we reach the mountain top.
 
 **2** Complete the advertisement with the words in brackets in the correct form.
-> After you ¹ *get off* (get off) the bus at Monkey River Village, you ² ____ (travel) up the river for five to six kilometres: you'll see iguanas on the tree branches and crocodiles by the river. As soon as the boat ³ ____ (reach) the jungle trail, you ⁴ ____ (walk) into the jungle to look for Howler monkeys. Cover your ears when you ⁵ ____ (hear) them – their loud calls can be heard for over two kilometres! Before you ⁶ ____ (leave), you ⁷ ____ (have) the opportunity to swim in the river. As soon as the group ⁸ ____ (be) dry and ready to go, we ⁹ ____ (return) to the village for a healthy Belizean dish at a local restaurant.
+> After you ¹ *get off* (get off) the bus at Monkey River Village, you ² `____` (travel) up the river for five to six kilometres: you'll see iguanas on the tree branches and crocodiles by the river. As soon as the boat ³ `____` (reach) the jungle trail, you ⁴ `____` (walk) into the jungle to look for Howler monkeys. Cover your ears when you ⁵ `____` (hear) them – their loud calls can be heard for over two kilometres! Before you ⁶ `____` (leave), you ⁷ `____` (have) the opportunity to swim in the river. As soon as the group ⁸ `____` (be) dry and ready to go, we ⁹ `____` (return) to the village for a healthy Belizean dish at a local restaurant.
 
 **3** Rewrite the two sentences as one with the words in brackets.
 1. You're going to the countryside. You'll feel better. (when) → *You'll feel better when you go to the countryside.* (example)
@@ -6411,14 +6411,14 @@ D Well, I don't think you should feel bad. He was only having fun …
 [Фото: a) жареные спринг-роллы с соусом; b) шоколадный торт с глазурью; c) булочки-сконы с джемом и сливками; d) тушёное мясо с овощами в глиняной посуде]
 
 **3** 🎧 10.1 Listen again and complete the sentences using between one and three words.
-1. **It's covered with** ____ which has a nice, bitter **taste**.
-2. **It's often served with** ____.
-3. **It's a kind of** stew … **It's made with** ____ lamb.
-4. The tagine has some ____ in it, so **it tastes** ____.
-5. The sauce has ____ in it to make it sour.
-6. **They are served as part of** a meal or ____.
-7. **It's a sort of** cake, but ____ than a cake.
-8. **You can eat them** ____ temperature.
+1. **It's covered with** `____` which has a nice, bitter **taste**.
+2. **It's often served with** `____`.
+3. **It's a kind of** stew … **It's made with** `____` lamb.
+4. The tagine has some `____` in it, so **it tastes** `____`.
+5. The sauce has `____` in it to make it sour.
+6. **They are served as part of** a meal or `____`.
+7. **It's a sort of** cake, but `____` than a cake.
+8. **You can eat them** `____` temperature.
 
 **4** Write the words from the box in the correct column in the table.
 `baked` `bitter` `boiled` `dessert` `fried` `herbs` `honey` `hot/spicy` `lamb` `mild` `plain` `raw` `sauce` `savoury` `snack` `sour` `spices` `stew` `sweet` `thick`
@@ -6485,15 +6485,15 @@ D Well, I don't think you should feel bad. He was only having fun …
 `become` `cook` `eat (×3)` `know` `share` `spend` `take` `talk` `watch`
 
 > **Are you a foodie?**
-> 1. Do you prefer ____ home-cooked food or café/restaurant food?
-> 2. Are you good at ____?
-> 3. Is there any food that you avoid ____ because it's unhealthy?
-> 4. Would you be happy to try a new dish without ____ what was in it?
-> 5. Is ____ photos of your food in restaurants and ____ them with friends strange, or normal?
-> 6. When your food arrives at the table, do you stop ____ and concentrate on ____ it?
-> 7. Do you enjoy ____ cookery programmes on TV?
-> 8. Have you ever considered ____ a vegetarian?
-> 9. Is ____ a lot of money on a meal wrong, when millions of people don't have enough to eat?
+> 1. Do you prefer `____` home-cooked food or café/restaurant food?
+> 2. Are you good at `____`?
+> 3. Is there any food that you avoid `____` because it's unhealthy?
+> 4. Would you be happy to try a new dish without `____` what was in it?
+> 5. Is `____` photos of your food in restaurants and `____` them with friends strange, or normal?
+> 6. When your food arrives at the table, do you stop `____` and concentrate on `____` it?
+> 7. Do you enjoy `____` cookery programmes on TV?
+> 8. Have you ever considered `____` a vegetarian?
+> 9. Is `____` a lot of money on a meal wrong, when millions of people don't have enough to eat?
 
 **11b** Why is the *-ing* form used in each question? Write S if it is the subject of a sentence, V if it is the object of a verb and P if it is the object of a preposition.
 
@@ -6514,14 +6514,14 @@ D Well, I don't think you should feel bad. He was only having fun …
 **1a** Look at the photos and complete the table with a word or phrase from the box.
 `apple juice` `chocolates` `frozen peas` `lemonade` `olives` `sparkling water` `tomatoes` `toothpaste`
 [Фото: бутылка воды, пакет горошка, банка лимонада, консервная банка томатов, тюбик пасты, стеклянная банка оливок, коробка конфет, пакет сока]
-1. a box of ____
-2. a can of ____
-3. a packet of ____
-4. a tin of ____
-5. a bottle of ____
-6. a tube of ____
-7. a jar of ____
-8. a carton of ____
+1. a box of `____`
+2. a can of `____`
+3. a packet of `____`
+4. a tin of `____`
+5. a bottle of `____`
+6. a tube of `____`
+7. a jar of `____`
+8. a carton of `____`
 
 **1b** Think of one more thing that can go in each type of container and add it to the table in exercise 1a.
 
@@ -6548,10 +6548,10 @@ d the future of cans
 e the reason why cans were invented
 
 **6** 🎧 10.4 Listen again and complete the sentences.
-1. Millions of years ago, water was kept in dried ____ skins and coconut shells.
-2. Cans were invented in the year ____ by a French chef.
-3. The first cans were used by ____.
-4. These days more than ____ cans are produced every year in the UK.
+1. Millions of years ago, water was kept in dried `____` skins and coconut shells.
+2. Cans were invented in the year `____` by a French chef.
+3. The first cans were used by `____`.
+4. These days more than `____` cans are produced every year in the UK.
 
 **7** Look at sentences a–c and answer the questions.
 a *The first cans were used by soldiers.*
@@ -6567,8 +6567,8 @@ c *The first 'safe' can opener was invented in 1925.*
 >   1. We use the active when we want to focus on the person or thing (the agent) that does the action. *A French chef invented the can in 1810.*
 >   2. We use the passive when we want to focus on the person or thing that the action happens to. *The first can was invented by a French chef in 1810.*
 > - We often use the passive when we don't know who the agent is, or when it is obvious or not important. *Over 18 billion cans are produced every year.* (It's not important who produces them.)
-> - We form the passive with the verb ¹ ____ (*is, am, was*, etc.) and the past participle (*made, grown*, etc.).
-> - If we want to say who does or did an action (the agent), we use the preposition ² ____. *The first cans were used by soldiers.*
+> - We form the passive with the verb ¹ `____` (*is, am, was*, etc.) and the past participle (*made, grown*, etc.).
+> - If we want to say who does or did an action (the agent), we use the preposition ² `____`. *The first cans were used by soldiers.*
 >
 > → Grammar Reference page 153 (см. ниже)
 
@@ -6578,15 +6578,15 @@ c *The first 'safe' can opener was invented in 1925.*
 
 > **Canned Dreams** (Reviews → Entertainment → Film)
 >
-> In the film *Canned Dreams* by Finnish director Katja Gauriloff, we ¹ ____ (learn) there's nothing simple about a can of ravioli.
+> In the film *Canned Dreams* by Finnish director Katja Gauriloff, we ¹ `____` (learn) there's nothing simple about a can of ravioli.
 >
-> As we watch the film, we ² ____ (take) on an amazing 30,000-kilometre journey through the eight countries where ravioli's main ingredients ³ ____ (come) from.
+> As we watch the film, we ² `____` (take) on an amazing 30,000-kilometre journey through the eight countries where ravioli's main ingredients ³ `____` (come) from.
 >
-> The wheat ⁴ ____ (grow) in Ukraine. The tomatoes in the sauce ⁵ ____ (grow) in Portugal. The filling inside the ravioli ⁶ ____ (make) of meat from Denmark and Poland. The eggs for the pasta come from France and the olive oil is from Italy. All the ingredients ⁷ ____ (take) to a factory in France, where the final product ⁸ ____ (prepare) and then put in cans. These aluminium cans are made from bauxite, which is mined in Brazil. Then the cans of ravioli ⁹ ____ (transport) to a supermarket shelf in Finland.
+> The wheat ⁴ `____` (grow) in Ukraine. The tomatoes in the sauce ⁵ `____` (grow) in Portugal. The filling inside the ravioli ⁶ `____` (make) of meat from Denmark and Poland. The eggs for the pasta come from France and the olive oil is from Italy. All the ingredients ⁷ `____` (take) to a factory in France, where the final product ⁸ `____` (prepare) and then put in cans. These aluminium cans are made from bauxite, which is mined in Brazil. Then the cans of ravioli ⁹ `____` (transport) to a supermarket shelf in Finland.
 >
-> The film focuses on the people who ¹⁰ ____ (produce) the ingredients. For each ingredient, Gauriloff interviews one or two workers and we hear all about their lives and dreams. Some enjoy their work. Others ¹¹ ____ (talk) about their hopes for a better life.
+> The film focuses on the people who ¹⁰ `____` (produce) the ingredients. For each ingredient, Gauriloff interviews one or two workers and we hear all about their lives and dreams. Some enjoy their work. Others ¹¹ `____` (talk) about their hopes for a better life.
 >
-> Gauriloff says her aim isn't to make us feel guilty about the difficult conditions for the workers, or about the environmental cost of so much transportation. Instead, she ¹² ____ (want) to show us how much human work goes into producing a can of food which sells for under $2.
+> Gauriloff says her aim isn't to make us feel guilty about the difficult conditions for the workers, or about the environmental cost of so much transportation. Instead, she ¹² `____` (want) to show us how much human work goes into producing a can of food which sells for under $2.
 >
 > [Постер фильма CANNED DREAMS — консервная банка на красном фоне]
 
@@ -6695,9 +6695,9 @@ c *The first 'safe' can opener was invented in 1925.*
 
 **10a** Complete the questions using the words in **bold** in exercise 9a. Then write a or b in the brackets to show which meaning.
 1. Is there anything you don't mind eating/drinking when it's *past* (*a*) its sell-by date? What? (example)
-2. Can you think of another ____ ( ) that supermarkets persuade you to spend more money?
-3. Would you like to have a healthier ____ ( )?
-4. How often do you need to ____ ( ) your mobile?
+2. Can you think of another `____` ( ) that supermarkets persuade you to spend more money?
+3. Would you like to have a healthier `____` ( )?
+4. How often do you need to `____` ( ) your mobile?
 
 **10b** Ask and answer the questions with a partner.
 
@@ -6716,14 +6716,14 @@ c *The first 'safe' can opener was invented in 1925.*
 4. What things can go wrong when you go to a restaurant (food, service, bill, etc.)?
 
 **2** 🎧 10.6 Listen to five conversations in which people have a problem in a restaurant. For each conversation, decide if the restaurant (R) or the customer (C) is at fault.
-1 ____ 2 ____ 3 ____ 4 ____ 5 ____
+1 `____` 2 `____` 3 `____` 4 `____` 5 `____`
 
 **3a** 🎧 10.6 Listen again and complete the phrases from the conversations.
-Conversation 1: 1 ____ you ____ bring me a cloth? · 2 Don't worry. It's not ____.
-Conversation 2: 3 There ____ be a mistake … · 4 You've ____ for two coffees … · 5 I'm ____ sorry.
-Conversation 3: 6 I ____ apologize.
-Conversation 4: 7 Would ____ waiting …? · 8 ____ about it.
-Conversation 5: 9 I'm ____ I can't eat this … · 10 I'd ____ something else, please.
+Conversation 1: 1 `____` you `____` bring me a cloth? · 2 Don't worry. It's not `____`.
+Conversation 2: 3 There `____` be a mistake … · 4 You've `____` for two coffees … · 5 I'm `____` sorry.
+Conversation 3: 6 I `____` apologize.
+Conversation 4: 7 Would `____` waiting …? · 8 `____` about it.
+Conversation 5: 9 I'm `____` I can't eat this … · 10 I'd `____` something else, please.
 
 **3b** 🎧 10.7 Listen to the phrases again and repeat them.
 
@@ -6801,11 +6801,11 @@ Conversation 5: 9 I'm ____ I can't eat this … · 10 I'd ____ something else, p
 [Фото: улица Корейского квартала в Нью-Йорке с вывесками; корейские блюда на столе]
 
 **1** Complete the sentences with a nationality word so they are true for you. Compare your sentences with a partner.
-1. I've never had ____ food.
-2. I tried eating ____ food once, and I hated it.
-3. There are lots of ____ restaurants in my city.
-4. ____ food is usually quite expensive in my country.
-5. I think that ____ food is very spicy.
+1. I've never had `____` food.
+2. I tried eating `____` food once, and I hated it.
+3. There are lots of `____` restaurants in my city.
+4. `____` food is usually quite expensive in my country.
+5. I think that `____` food is very spicy.
 
 **2** Look at the photos. Where is this? What sort of food are they eating?
 
@@ -6836,16 +6836,16 @@ f. Some people add herbs to make Japchae sweeter.
 **1** Complete the text with the active or passive form of the verb in brackets, in the present or past simple.
 
 > **A multibillion-dollar industry**
-> Bottled water is a multibillion-dollar industry. Fifty billion litres ¹ ____ (consume) globally every year. But when bottled water ² ____ (first bring) onto the market, nobody ³ ____ (want) to buy it. However, that changed in the late 1980s when water ⁴ ____ (sell) in PET bottles. PET (polyethylene terephthalate) is a kind of strong, light and safe plastic. It ⁵ ____ (make) from petroleum and it ⁶ ____ (now use) for the packaging of many different products, from soap to ready meals. Around this time, we ⁷ ____ (also tell) by the World Health Organization that we ⁸ ____ (need) to drink about 2 litres of water a day. This was great news for the bottled water industry and, between 1990 and 2000, the sales of bottled water doubled.
+> Bottled water is a multibillion-dollar industry. Fifty billion litres ¹ `____` (consume) globally every year. But when bottled water ² `____` (first bring) onto the market, nobody ³ `____` (want) to buy it. However, that changed in the late 1980s when water ⁴ `____` (sell) in PET bottles. PET (polyethylene terephthalate) is a kind of strong, light and safe plastic. It ⁵ `____` (make) from petroleum and it ⁶ `____` (now use) for the packaging of many different products, from soap to ready meals. Around this time, we ⁷ `____` (also tell) by the World Health Organization that we ⁸ `____` (need) to drink about 2 litres of water a day. This was great news for the bottled water industry and, between 1990 and 2000, the sales of bottled water doubled.
 
 **2a** Complete the sentences with a verb from the box in the *-ing* form.
 `buy` `drink` `get` `pay` `protect` `spend`
-1. I enjoy ____ bottled water because it tastes purer than tap water.
-2. I worry about ____ ill from tap water.
-3. ____ money for something you can get for free is crazy.
-4. I avoid ____ bottled water because the bottles cause pollution.
-5. When I'm really thirsty, I don't think about ____ the environment.
-6. ____ money on bottled water is wrong when many people don't have clean water.
+1. I enjoy `____` bottled water because it tastes purer than tap water.
+2. I worry about `____` ill from tap water.
+3. `____` money for something you can get for free is crazy.
+4. I avoid `____` bottled water because the bottles cause pollution.
+5. When I'm really thirsty, I don't think about `____` the environment.
+6. `____` money on bottled water is wrong when many people don't have clean water.
 
 **2b** Work with a partner. Which sentences do you agree with?
 
@@ -6864,9 +6864,9 @@ f. Some people add herbs to make Japchae sweeter.
 **4b** Work in a group. Describe your favourite savoury and sweet snack.
 
 **5a** Use the same word to complete each pair of sentences.
-1. a There are two biscuits ____, one for you and one for me. · b The car park's on the ____ of the station.
-2. a It's a long ____ to the nearest shop. · b Running is a good ____ to get fit.
-3. a The film's very ____. It'll make you laugh. · b This chicken smells ____. We should throw it away.
+1. a There are two biscuits `____`, one for you and one for me. · b The car park's on the `____` of the station.
+2. a It's a long `____` to the nearest shop. · b Running is a good `____` to get fit.
+3. a The film's very `____`. It'll make you laugh. · b This chicken smells `____`. We should throw it away.
 
 **5b** Work with a partner. Write two more pairs of sentences like the ones in exercise 5a. Choose from the words in the box.
 `pretty` `past` `charge` `figure` `mark` `clear`
@@ -6907,7 +6907,7 @@ We also use the *-ing* form after these common verbs: *imagine, keep, go, stop, 
 
 **1** Complete the article with verbs from the box. Use the *-ing* form.
 `put` `keep` `eat` `serve` `drink` `bake` `buy`
-> Many of us have a habit of ¹ *putting* (example) old food in the bin. But ² ____ some foods after the date on the packet is safe. For example, ³ ____ crisps to friends a month after the 'best before' date is not a problem. You can make them tasty again by ⁴ ____ them in the oven with some oil! You can eat old chocolate too, and you can eat eggs 4–5 weeks after ⁵ ____ them, but avoid ⁶ ____ them above 5°C. And what about milk? Most of us hate ⁷ ____ sour milk, but it probably won't hurt you!
+> Many of us have a habit of ¹ *putting* (example) old food in the bin. But ² `____` some foods after the date on the packet is safe. For example, ³ `____` crisps to friends a month after the 'best before' date is not a problem. You can make them tasty again by ⁴ `____` them in the oven with some oil! You can eat old chocolate too, and you can eat eggs 4–5 weeks after ⁵ `____` them, but avoid ⁶ `____` them above 5°C. And what about milk? Most of us hate ⁷ `____` sour milk, but it probably won't hurt you!
 
 **2** Write a single sentence with the same meaning. Use an *-ing* form.
 1. I cooked with my daughter yesterday. It was fun. → *Cooking with my daughter was fun.* (example)
@@ -6966,7 +6966,7 @@ In passive sentences it is often not necessary to give information about the age
 6. often / not / is / served / dinner / 10 p.m. / before
 
 **3** Complete the article with the passive form of the verbs in brackets.
-> Putting mineral water into bottles is quick. When the water comes out of the ground, it ¹ *is taken* (take) just a few metres to a 'bottling hall', where clean bottles ² ____ (fill) with the water. This ³ ____ (do) by a machine. A few seconds later, the plastic tops ⁴ ____ (put) on the bottles by the same machine. Next, each bottle ⁵ ____ (dry) so labels can be stuck on easily. After that, the bottles ⁶ ____ (pack) into trays and then they ⁷ ____ (wrap), before the cases of water ⁸ ____ (deliver) to customers.
+> Putting mineral water into bottles is quick. When the water comes out of the ground, it ¹ *is taken* (take) just a few metres to a 'bottling hall', where clean bottles ² `____` (fill) with the water. This ³ `____` (do) by a machine. A few seconds later, the plastic tops ⁴ `____` (put) on the bottles by the same machine. Next, each bottle ⁵ `____` (dry) so labels can be stuck on easily. After that, the bottles ⁶ `____` (pack) into trays and then they ⁷ `____` (wrap), before the cases of water ⁸ `____` (deliver) to customers.
 
 ---
 
@@ -6974,14 +6974,14 @@ In passive sentences it is often not necessary to give information about the age
 
 ### 10.1 Exercise 12 (All students, p. 129)
 Use a verb + *-ing* form to complete the sentences with your own ideas.
-1. I could never give up ____.
-2. In my view, ____ is one of life's greatest pleasures.
-3. I've read that ____ is a very unhealthy thing to do.
-4. I'm totally against ____.
-5. I can't think of anything more boring than ____.
-6. People tell me I'm good at ____.
-7. I find ____ very relaxing.
-8. I'm really looking forward to ____ one day.
+1. I could never give up `____`.
+2. In my view, `____` is one of life's greatest pleasures.
+3. I've read that `____` is a very unhealthy thing to do.
+4. I'm totally against `____`.
+5. I can't think of anything more boring than `____`.
+6. People tell me I'm good at `____`.
+7. I find `____` very relaxing.
+8. I'm really looking forward to `____` one day.
 
 ### 10.2 Exercise 13 — Student A (p. 129)
 **a** Make present simple or past simple passive questions using the prompts below.
@@ -7111,10 +7111,10 @@ g Car factory creates 2,000 new jobs
 **3a** Look at the words and phrases in exercises 1 and 2 and check you know their meaning.
 
 **3b** Complete the statements using words and phrases from exercises 1 and 2.
-1. Many people are looking for jobs abroad because of high ____ in my country.
-2. There has been an increase in extreme weather conditions as a result of ____.
-3. The government has introduced strict ____ on tobacco and alcohol to improve public ____.
-4. The ____ is slowly rising. There are now about 60 million people living in this country.
+1. Many people are looking for jobs abroad because of high `____` in my country.
+2. There has been an increase in extreme weather conditions as a result of `____`.
+3. The government has introduced strict `____` on tobacco and alcohol to improve public `____`.
+4. The `____` is slowly rising. There are now about 60 million people living in this country.
 
 **3c** Which of the statements above are true for your country?
 
@@ -7129,9 +7129,9 @@ g Car factory creates 2,000 new jobs
 
 | | A What is the idea? | B How would it improve the world? |
 |---|---|---|
-| 1 | ____ | Could help scientists find ¹ ____ for illnesses, e.g. ² ____ disease and Alzheimer's. Could solve social & ³ ____ problems. |
-| 2 | ____ | Salsa helps you get ⁴ ____ and be happy. More happiness = less ⁵ ____ & less ⁶ ____. |
-| 3 | ____ | Little gifts, e.g. some ⁷ ____, a little toy, some home-made ⁸ ____ would make the world seem ⁹ ____ and friendlier. |
+| 1 | `____` | Could help scientists find ¹ `____` for illnesses, e.g. ² `____` disease and Alzheimer's. Could solve social & ³ `____` problems. |
+| 2 | `____` | Salsa helps you get ⁴ `____` and be happy. More happiness = less ⁵ `____` & less ⁶ `____`. |
+| 3 | `____` | Little gifts, e.g. some ⁷ `____`, a little toy, some home-made ⁸ `____` would make the world seem ⁹ `____` and friendlier. |
 
 **5b** 🎧 11.1 Listen again and complete the notes for question B.
 
@@ -7142,10 +7142,10 @@ g Car factory creates 2,000 new jobs
 **7a** 🎧 11.2 Listen to the judge's opinions about the ideas. Are her scores the same as yours?
 
 **7b** 🎧 11.2 Listen again and complete the sentences.
-1. I would ____ a smart pill if I ____ it was safe.
-2. If only a few people ____ afford them, that would give them an unfair advantage.
-3. If you ____ a little bit every day, then you would ____ confident.
-4. If everybody ____ a gift to a neighbour once a year, it wouldn't ____ the world's problems.
+1. I would `____` a smart pill if I `____` it was safe.
+2. If only a few people `____` afford them, that would give them an unfair advantage.
+3. If you `____` a little bit every day, then you would `____` confident.
+4. If everybody `____` a gift to a neighbour once a year, it wouldn't `____` the world's problems.
 
 **8** Look at the sentences above and answer the questions.
 1. Do they describe situations that are real or imaginary?
@@ -7218,16 +7218,16 @@ e From weeks to minutes
 
 > **Media milestones**
 >
-> **1** ____
+> **1** `____`
 > The first newspapers appeared in the 17th century, but ordinary people didn't use to buy them often because they were expensive. This changed in the 1850s with the invention of powerful printing presses, which could print 10,000 papers per hour. As a result, newspaper prices came down and more people could afford to buy them. Thanks to another new invention, the photograph, it was also the first time that newspapers contained pictures as well as ==articles==.
 >
-> **2** ____
+> **2** `____`
 > When a volcano erupted on the Pacific island of Krakatoa in 1883, it killed 36,000 people. It was one of the worst ==natural disasters== in history. It was also significant because it was the first time that news could travel around the world in minutes, using undersea electrical telegraph wires. Before the telegraph was invented, it used to take weeks for news to travel to a different continent. News of Abraham Lincoln's death, for example, took nearly two weeks to ==reach== Europe in 1865.
 >
-> **3** ____
+> **3** `____`
 > In the early 20th century, before televisions became popular, people used to go to the cinema to watch the news. Ten-minute films called 'news reels' contained moving images of four or five top news stories. The news reels were changed ==weekly==, not daily, so the news wasn't always ==up to date==. Nowadays, they are important as historical documents, as they provide the only audiovisual records of those times.
 >
-> **4** ____
+> **4** `____`
 > At the start of the 21st century, developments in smartphone technology and the growth of ==social media== like Twitter, Facebook and Instagram have completely changed the way that we get our news. Now anybody can ==report== news. This is sometimes called 'citizen journalism'. One of the first and most famous examples of it happened in New York in 2009 when a plane carrying 150 passengers landed in the Hudson River after a flock of birds flew into the plane's engine. People who saw the ==crash== posted comments and photos on Twitter and the news ==spread== around the world in minutes. Professional ==journalists== didn't arrive at the scene until 15 minutes later.
 >
 > (==слово== — в книге выделено жёлтым маркером)
@@ -7243,11 +7243,11 @@ b *Ordinary people didn't use to buy newspapers very often.*
 **6** Complete the rules in the Grammar focus box with the words *did, not* and *once*.
 
 > **GRAMMAR FOCUS — *used to***
-> - We use *used to* + infinitive to talk about habits and situations that were true in the past but are ¹ ____ true now.
+> - We use *used to* + infinitive to talk about habits and situations that were true in the past but are ¹ `____` true now.
 >   *It used to take weeks for news to travel to a different continent.*
-> - We can't use *used to* to talk about something which only happened ² ____.
+> - We can't use *used to* to talk about something which only happened ² `____`.
 >   *In 2009 a plane crashed in the Hudson river.* NOT ~~In 2009 a plane used to crash in the Hudson River.~~
-> - We use the auxiliary verb ³ ____ in negative sentences and questions.
+> - We use the auxiliary verb ³ `____` in negative sentences and questions.
 >   *In the past people didn't use to send texts. How did people use to get their news?*
 >
 > → Grammar Reference page 155 (см. ниже)
@@ -7274,18 +7274,18 @@ b *Ordinary people didn't use to buy newspapers very often.*
 ### Vocabulary & Speaking — the news
 
 **9** Complete the sentences. Use the highlighted words in exercise 4.
-1. The news you get on ____ sites such as Twitter is always ____.
-2. ____ like floods and forest fires affect thousands of people every year.
-3. I read a couple of interesting ____ in today's newspaper about science and technology.
-4. There was a car ____ on the motorway this morning, but nobody was hurt.
-5. A ____'s job is to find and ____ news as quickly and correctly as possible.
-6. How long did it take Apollo 11 to ____ the moon?
-7. International news ____ very slowly before the telegraph was invented.
-8. I used to read a newspaper every day. Now I read a ____ paper, on a Sunday.
+1. The news you get on `____` sites such as Twitter is always `____`.
+2. `____` like floods and forest fires affect thousands of people every year.
+3. I read a couple of interesting `____` in today's newspaper about science and technology.
+4. There was a car `____` on the motorway this morning, but nobody was hurt.
+5. A `____'s` job is to find and `____` news as quickly and correctly as possible.
+6. How long did it take Apollo 11 to `____` the moon?
+7. International news `____` very slowly before the telegraph was invented.
+8. I used to read a newspaper every day. Now I read a `____` paper, on a Sunday.
 
 **10** Complete the sentences to make them true for you. Then compare your ideas with a partner and ask each other questions to find out more.
 1. If I want up-to-date news I …
-2. I think ____ has very interesting articles.
+2. I think `____` has very interesting articles.
 3. I think/don't think ordinary people should report the news because …
 4. I sometimes/never use social media to share articles and photos with friends because …
 5. I read/don't read a weekly newspaper because …
@@ -7315,8 +7315,8 @@ a natural disasters · b man-made news events
 > [Фото: подводные статуи людей на морском дне — «Circle of Children» (круг из детей, держащихся за руки), «Grace Reef» (лежащая женская фигура в песке), коралловый риф с рыбами, водолаз]
 
 **2a** 🎧 11.3 Listen to some phrases from an interview about Jason de Caires Taylor. Complete the phrases.
-1. Why ____ there?
-2. ____ always loved …
+1. Why `____` there?
+2. `____` always loved …
 
 **2b** 🎧 11.4 Read and listen to the information in the Unlock the code box about common expressions.
 
@@ -7396,10 +7396,10 @@ a natural disasters · b man-made news events
 *You can set up a business, a company or a meeting.*
 
 **12a** `TASK` Write five sentences with a phrasal verb in each. The sentences should be true for you. Leave a gap for the phrasal verb.
-*I would like to ____ my own company one day.*
+*I would like to `____` my own company one day.*
 
 **12b** Work with a partner. Take turns to read your sentence and guess the missing phrasal verb. Ask follow-up questions.
-*A I would like to ____ my own company one day. / B Is it 'set up'? / A Yes. / B What kind of company would you like to set up?*
+*A I would like to `____` my own company one day. / B Is it 'set up'? / A Yes. / B What kind of company would you like to set up?*
 
 ---
 
@@ -7426,14 +7426,14 @@ a natural disasters · b man-made news events
 
 **3** 🎧 11.9 Complete the sentences using the words in the box. Then listen again and check your answers.
 `maybe` `take` `right` `disagree` `sure` `agree` `point` `views`
-1. No, I'm afraid I ____.
-2. Well, ____, yeah.
-3. That's a good ____.
-4. Yeah, I ____.
-5. I'm not ____ about that.
-6. I ____ your point, but …
-7. I don't have strong ____ on this.
-8. That's ____.
+1. No, I'm afraid I `____`.
+2. Well, `____`, yeah.
+3. That's a good `____`.
+4. Yeah, I `____`.
+5. I'm not `____` about that.
+6. I `____` your point, but …
+7. I don't have strong `____` on this.
+8. That's `____`.
 
 **4a** Match the phrases in exercise 3 to these functions.
 a expressing opinions · b agreeing · c disagreeing
@@ -7596,18 +7596,18 @@ g. Why do some countries think that the EU has too much power?
 **2b** Work with a partner and discuss the advantages and disadvantages of these changes.
 
 **3a** Complete these sentences with one word. The first letter is given.
-1. When there is h____ unemployment, many people are out of work.
-2. N____ disasters include floods and hurricanes.
-3. Many trees will be destroyed if there is a forest f____.
-4. Facebook and LinkedIn are examples of social m____.
-5. Global w____ is a big environmental problem.
-6. When there is unemployment, the government tries to c____ jobs.
-7. If there are problems with the banks, it can cause a f____ crisis.
-8. World h____ is an important problem: millions of people don't have enough to eat.
+1. When there is `h____` unemployment, many people are out of work.
+2. `N____` disasters include floods and hurricanes.
+3. Many trees will be destroyed if there is a forest `f____`.
+4. Facebook and LinkedIn are examples of social `m____`.
+5. Global `w____` is a big environmental problem.
+6. When there is unemployment, the government tries to `c____` jobs.
+7. If there are problems with the banks, it can cause a `f____` crisis.
+8. World `h____` is an important problem: millions of people don't have enough to eat.
 
 **3b** 🎧 11.13 Use phrases from exercise 3a to complete this news report. Then listen and check your answers.
-> The ¹ ____ in the woods of the northern provinces is the second ² ____ to affect the region after last June's floods. The area also has very ³ ____, with around 40% of under 30-year-olds out of work.
-> Yesterday, we heard that a multinational company has decided not to build a new factory here. People had hoped this would ⁴ ____ in the region. When they heard the news, many young people wrote angrily on ⁵ ____.
+> The ¹ `____` in the woods of the northern provinces is the second ² `____` to affect the region after last June's floods. The area also has very ³ `____`, with around 40% of under 30-year-olds out of work.
+> Yesterday, we heard that a multinational company has decided not to build a new factory here. People had hoped this would ⁴ `____` in the region. When they heard the news, many young people wrote angrily on ⁵ `____`.
 
 **3c** Work with a partner. Talk about a region in your country which has suffered natural or man-made problems.
 
@@ -7622,11 +7622,11 @@ g. Why do some countries think that the EU has too much power?
 
 **5a** 🎧 11.14 Listen to people agreeing and disagreeing with the statement below and complete their answers.
 > *We spend all day connected – by phone, on the internet, etc. People today find it difficult to be alone.*
-1. You know, this is probably ____.
-2. I'm ____, I don't really ____.
-3. In ____, young people in particular find it very hard to be alone.
-4. Yeah, I ____. I'm always on the phone or listening to something.
-5. I ____, we do spend more time in contact with people now, but we still have quiet moments.
+1. You know, this is probably `____`.
+2. I'm `____`, I don't really `____`.
+3. In `____`, young people in particular find it very hard to be alone.
+4. Yeah, I `____`. I'm always on the phone or listening to something.
+5. I `____`, we do spend more time in contact with people now, but we still have quiet moments.
 
 **5b** Work in a group and discuss the statement, using the phrases above.
 
@@ -7664,10 +7664,10 @@ The structure *if* + past tense + *would* is often called 'the second conditiona
 
 **2** Complete the second sentence with *if* + past tense + *would* so it has a similar meaning to the first.
 1. Unemployment is high so my friends don't have jobs. → *If unemployment wasn't high, my friends would have jobs.* (example)
-2. I don't like this programme – the topic isn't interesting. → I ____
-3. Politicians receive a lot of money and many people are angry about it. → If ____
-4. There are lots of social problems in this area so we don't enjoy living here. → We ____
-5. Farming is difficult because the weather changes a lot. → Farming ____
+2. I don't like this programme – the topic isn't interesting. → I `____`
+3. Politicians receive a lot of money and many people are angry about it. → If `____`
+4. There are lots of social problems in this area so we don't enjoy living here. → We `____`
+5. Farming is difficult because the weather changes a lot. → Farming `____`
 
 **3** Look at the cause and effect chart about the effects of providing clean water. Write a second conditional sentence to connect each cause and effect.
 1 everyone has clean water → 2 people don't drink from rivers → 3 fewer people get diseases → 4 hospitals are less crowded → 5 the cost of health care falls → 6 more is spent on education → 7 people do better jobs → 8 the economic situation improves
@@ -7691,7 +7691,7 @@ We use *used to* + infinitive to talk about regular actions and situations that 
 **Exercises**
 
 **1** Complete the article with *used to* and the verb in brackets.
-> Before people could print books and newspapers, information ¹ *used to pass* (pass) from person to person. Ordinary people ² ____ (get) their news from places like churches or mosques, and people ³ ____ (trust) words that came directly from another person. Most people ⁴ ____ (not travel) because roads ⁵ ____ (not be) safe for travellers, so market traders ⁶ ____ (take) stories with them as they went from town to town. Places that ⁷ ____ (not have) markets ⁸ ____ (get) information from singers or theatre groups and, in fact, important information ⁹ ____ (be) remembered through songs or short poems.
+> Before people could print books and newspapers, information ¹ *used to pass* (pass) from person to person. Ordinary people ² `____` (get) their news from places like churches or mosques, and people ³ `____` (trust) words that came directly from another person. Most people ⁴ `____` (not travel) because roads ⁵ `____` (not be) safe for travellers, so market traders ⁶ `____` (take) stories with them as they went from town to town. Places that ⁷ `____` (not have) markets ⁸ `____` (get) information from singers or theatre groups and, in fact, important information ⁹ `____` (be) remembered through songs or short poems.
 
 **2** Correct the mistakes in the highlighted sentences.
 1. I use to write for my university magazine. → *I used to* (example)
@@ -7869,12 +7869,12 @@ Yesterday, we heard that a multinational company has decided not to build a new 
 
 **6** 🎧 12.1 Listen again and complete the notes.
 > **History of open-plan offices**
-> First open-plan offices appeared in ¹ ____ at the end of the ² ____ century.
-> Aim: to help workers to communicate and share ³ ____.
+> First open-plan offices appeared in ¹ `____` at the end of the ² `____` century.
+> Aim: to help workers to communicate and share ³ `____`.
 > **Noise in open-plan offices**
-> Scientists say it's impossible to understand more than ⁴ ____ conversations at same time. Research shows ⁵ ____% less work is produced in noisy open-plan offices.
-> Another problem: some offices are too ⁶ ____ for private conversation.
-> Solution can be 'pink noise'. Sounds like ⁷ ____ in the trees or falling rain.
+> Scientists say it's impossible to understand more than ⁴ `____` conversations at same time. Research shows ⁵ `____`% less work is produced in noisy open-plan offices.
+> Another problem: some offices are too ⁶ `____` for private conversation.
+> Solution can be 'pink noise'. Sounds like ⁷ `____` in the trees or falling rain.
 
 **7** Work in a group. Think of solutions to the problems of open-plan offices. Present your ideas to the class.
 
@@ -7897,17 +7897,17 @@ b *I've worked in this office for five years.*
 > → Grammar Reference page 156 (см. ниже)
 
 **9** Do the phrases below go with *for* or *since*? Write *for* or *since* before each phrase.
-____ three o'clock · ____ a couple of days · ____ an hour · ____ many years · ____ ages · ____ I left school · ____ a long time · ____ last year · ____ we arrived here · ____ Monday
+`____` three o'clock · `____` a couple of days · `____` an hour · `____` many years · `____` ages · `____` I left school · `____` a long time · `____` last year · `____` we arrived here · `____` Monday
 
 **10** Complete the web postings with *for* and *since* and the correct form of the verbs in brackets (present simple, present perfect simple or past simple).
 
 > **Open-plan offices – love them or hate them?**
 >
-> **Posted by Vanya:** I ¹ ____ (work) at this company ² ____ eleven years and I ³ ____ (have) my own office ⁴ ____ last May. Before that I ⁵ ____ (work) in open-plan offices but always wanted a private office. Now I have one and I ⁶ ____ (feel) lonely and bored all day!
+> **Posted by Vanya:** I ¹ `____` (work) at this company ² `____` eleven years and I ³ `____` (have) my own office ⁴ `____` last May. Before that I ⁵ `____` (work) in open-plan offices but always wanted a private office. Now I have one and I ⁶ `____` (feel) lonely and bored all day!
 >
-> **Posted by Loz:** Phones ringing. Emails pinging. Colleagues shouting. It's a nightmare! I ⁷ ____ (not be) able to work properly ⁸ ____ my company decided to put us all together in one big office. The company has saved lots of money, though …
+> **Posted by Loz:** Phones ringing. Emails pinging. Colleagues shouting. It's a nightmare! I ⁷ `____` (not be) able to work properly ⁸ `____` my company decided to put us all together in one big office. The company has saved lots of money, though …
 >
-> **Posted by Yoshi:** Open-plan offices ⁹ ____ (be) unhealthy places. When I worked in an open-plan office I constantly ¹⁰ ____ (get) ill. I now have my own office and I ¹¹ ____ (not have) a cold ¹² ____ ages.
+> **Posted by Yoshi:** Open-plan offices ⁹ `____` (be) unhealthy places. When I worked in an open-plan office I constantly ¹⁰ `____` (get) ill. I now have my own office and I ¹¹ `____` (not have) a cold ¹² `____` ages.
 
 **PRONUNCIATION — *has* and *have***
 
@@ -7940,26 +7940,26 @@ ____ three o'clock · ____ a couple of days · ____ an hour · ____ many years �
 
 **3** 🎧 12.5 Complete the sentences from the listening with the words in the box. Listen again and check your answers.
 `meetings` `emails` `business` `team (×2)` `presentations` `paperwork` `staff` `enquiries` `clients`
-1. My job is to advise ____ about their advertising campaigns.
-2. I attend five or six ____ a day.
-3. I often have to give ____.
-4. I manage a ____ of fifteen people.
-5. I train kitchen and waiting ____.
-6. I also do a lot of ____.
-7. I work in a ____ of four people.
-8. We run the day-to-day ____ of the court.
-9. We answer phone ____ and deal with ____.
+1. My job is to advise `____` about their advertising campaigns.
+2. I attend five or six `____` a day.
+3. I often have to give `____`.
+4. I manage a `____` of fifteen people.
+5. I train kitchen and waiting `____`.
+6. I also do a lot of `____`.
+7. I work in a `____` of four people.
+8. We run the day-to-day `____` of the court.
+9. We answer phone `____` and deal with `____`.
 
 **4** Match the words and phrases in the boxes to the pairs of verbs below.
 `new staff` `meetings` `reports` `customer enquiries` `a team` `the phone` `clients` `presentations`
-1. employ/recruit, train ____
-2. deal with, answer ____
-3. type up, write ____
-4. organize, attend ____
-5. advise, entertain ____
-6. manage, work in ____
-7. write, give ____
-8. answer, talk on ____
+1. employ/recruit, train `____`
+2. deal with, answer `____`
+3. type up, write `____`
+4. organize, attend `____`
+5. advise, entertain `____`
+6. manage, work in `____`
+7. write, give `____`
+8. answer, talk on `____`
 
 **5a** Work with a partner and discuss the questions.
 1. Which of these activities do you think are most challenging?
@@ -8052,10 +8052,10 @@ ____ three o'clock · ____ a couple of days · ____ an hour · ____ many years �
 5. They offered me the job. However, *I didn't take it / I took it*.
 
 **2c** Complete the sentences with your own ideas.
-1. I like my job. However, ____.
-2. He ____, even though he couldn't afford it.
-3. She didn't reply to my question. Instead she ____.
-4. We ____, despite the bad weather.
+1. I like my job. However, `____`.
+2. He `____`, even though he couldn't afford it.
+3. She didn't reply to my question. Instead she `____`.
+4. We `____`, despite the bad weather.
 
 **3** Read the stories from a website for people who work in recruitment. Match four of the stories to the pictures.
 [Рисунки: a) кандидат говорит по телефону во время собеседования; b) кандидат пускает бумажный самолётик; c) мужчина снял рубашку — спина в татуировках насекомых; d) кандидат набивает карманы конфетами из вазы]
@@ -8099,9 +8099,9 @@ f didn't behave seriously enough in his interview
 > - It is also used in fixed phrases, e.g. *in love*.
 
 **7b** Add the highlighted phrases from the stories to the correct place in the mind map.
-- **A Wearing something:** in a suit, dressed in black, ____
-- **B Talking about a profession:** in nursing, in education, ____
-- **C Talking about position in time or place:** in ten minutes, in the distance, ____
+- **A Wearing something:** in a suit, dressed in black, `____`
+- **B Talking about a profession:** in nursing, in education, `____`
+- **C Talking about position in time or place:** in ten minutes, in the distance, `____`
 
 **8** Look at the fixed phrases in **bold** in sentences 1–6. Work out their meaning from the context and match them to the definitions a–f.
 1. He never tidies his desk. It's always **in a mess**.
@@ -8120,13 +8120,13 @@ f quickly
 
 **9a** Complete the questions with a phrase which includes *in* and a word from the box.
 `charge` `mess` `front` `hurry` `common` `five years' time` `trouble`
-1. Do you feel as if you're always ____?
-2. Do you hate it if your desk is ____?
-3. Have you ever had to speak ____ of a big audience?
-4. Are you ____ of the finances at home?
-5. Were you often ____ at school?
-6. Do you have a lot ____ with your closest friend?
-7. Would you like to live somewhere different ____?
+1. Do you feel as if you're always `____`?
+2. Do you hate it if your desk is `____`?
+3. Have you ever had to speak `____` of a big audience?
+4. Are you `____` of the finances at home?
+5. Were you often `____` at school?
+6. Do you have a lot `____` with your closest friend?
+7. Would you like to live somewhere different `____`?
 
 **9b** Work in a group and ask and answer the questions.
 
@@ -8148,20 +8148,20 @@ f quickly
 
 > **Curriculum Vitae — Stefan Nielsen** [Фото: молодой мужчина с бородой в пиджаке]
 > NATIONALITY: Danish
-> ¹ ____: 16 December 1989
-> ² ____: san@bluemail.dk
-> **³ ____**
+> ¹ `____`: 16 December 1989
+> ² `____`: san@bluemail.dk
+> **³ `____`**
 > 2009–10 Bachelor of Arts in Business Management
 > 2006–09 Certificate in Fashion Design
-> **⁴ ____**
+> **⁴ `____`**
 > 2014–present Fashion Retail Manager: manage a team of 75, develop marketing strategies, prepare weekly sales reports, develop programmes to improve customer service
 > 2011–13 Assistant Store Manager: interviewed and trained new staff members, worked with Store Manager to choose monthly stock, managed window displays
-> **⁵ ____**
+> **⁵ `____`**
 > Languages: Danish and English
 > Good IT skills and knowledge of latest software systems
-> **⁶ ____**
+> **⁶ `____`**
 > Martial arts, badminton
-> **⁷ ____**
+> **⁷ `____`**
 > Doctor Mikkel Jensen, Copenhagen Business School
 > Astrid Malling, Illum Department Store, Copenhagen
 
@@ -8279,12 +8279,12 @@ g. She sometimes has to get many people to sign a document.
 ## Review — p. 125
 
 **1a** Complete the sentences with the correct form of the verbs in brackets and your own ideas.
-1. I ____ (live) in my current home since …
-2. I ____ (not have) a cold since …
-3. I ____ (not eat) in a restaurant for …
-4. I ____ (be) … since …
-5. I ____ (know) … for …
-6. I ____ (have) … since …
+1. I `____` (live) in my current home since …
+2. I `____` (not have) a cold since …
+3. I `____` (not eat) in a restaurant for …
+4. I `____` (be) … since …
+5. I `____` (know) … for …
+6. I `____` (have) … since …
 
 **1b** Work with a partner and compare your sentences. Ask extra questions to find out more.
 
@@ -8319,11 +8319,11 @@ g. She sometimes has to get many people to sign a document.
 
 **6a** Complete the answers to the interview questions with the words in the box. Then match the answers to questions a–e.
 `into` `at` `to` `as` `in`
-1. I've got a university degree ____ law.
-2. I've worked ____ an administrator for six years.
-3. I'm good ____ working in a team.
-4. I find it hard ____ manage my time.
-5. I'd really like to get ____ making children's TV programmes.
+1. I've got a university degree `____` law.
+2. I've worked `____` an administrator for six years.
+3. I'm good `____` working in a team.
+4. I find it hard `____` manage my time.
+5. I'd really like to get `____` making children's TV programmes.
 
 a What is one of your greatest strengths?
 b Do you have any weaknesses?
@@ -8367,11 +8367,11 @@ We use the present perfect to talk about present situations that started in the 
 | 6 Gazzetta di Mantova | prints newspapers | 1664 |
 
 1. *Sean's Bar has served drinks since 1900.* (example)
-2. ____ almost 1,000 years.
-3. ____ 718.
-4. ____ nine centuries.
-5. ____ 1422.
-6. ____ many years.
+2. `____` almost 1,000 years.
+3. `____` 718.
+4. `____` nine centuries.
+5. `____` 1422.
+6. `____` many years.
 
 **2** Write questions and sentences in the present perfect using *how long, for* or *since*.
 1. you / be / a journalist ? Six months. → *How long have you been a journalist? Six months.* (example)

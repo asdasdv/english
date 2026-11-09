@@ -31,10 +31,10 @@ g Car factory creates 2,000 new jobs
 **3a** Look at the words and phrases in exercises 1 and 2 and check you know their meaning.
 
 **3b** Complete the statements using words and phrases from exercises 1 and 2.
-1. Many people are looking for jobs abroad because of high ____ in my country.
-2. There has been an increase in extreme weather conditions as a result of ____.
-3. The government has introduced strict ____ on tobacco and alcohol to improve public ____.
-4. The ____ is slowly rising. There are now about 60 million people living in this country.
+1. Many people are looking for jobs abroad because of high `____` in my country.
+2. There has been an increase in extreme weather conditions as a result of `____`.
+3. The government has introduced strict `____` on tobacco and alcohol to improve public `____`.
+4. The `____` is slowly rising. There are now about 60 million people living in this country.
 
 **3c** Which of the statements above are true for your country?
 
@@ -49,9 +49,9 @@ g Car factory creates 2,000 new jobs
 
 | | A What is the idea? | B How would it improve the world? |
 |---|---|---|
-| 1 | ____ | Could help scientists find ¹ ____ for illnesses, e.g. ² ____ disease and Alzheimer's. Could solve social & ³ ____ problems. |
-| 2 | ____ | Salsa helps you get ⁴ ____ and be happy. More happiness = less ⁵ ____ & less ⁶ ____. |
-| 3 | ____ | Little gifts, e.g. some ⁷ ____, a little toy, some home-made ⁸ ____ would make the world seem ⁹ ____ and friendlier. |
+| 1 | `____` | Could help scientists find ¹ `____` for illnesses, e.g. ² `____` disease and Alzheimer's. Could solve social & ³ `____` problems. |
+| 2 | `____` | Salsa helps you get ⁴ `____` and be happy. More happiness = less ⁵ `____` & less ⁶ `____`. |
+| 3 | `____` | Little gifts, e.g. some ⁷ `____`, a little toy, some home-made ⁸ `____` would make the world seem ⁹ `____` and friendlier. |
 
 **5b** 🎧 11.1 Listen again and complete the notes for question B.
 
@@ -62,10 +62,10 @@ g Car factory creates 2,000 new jobs
 **7a** 🎧 11.2 Listen to the judge's opinions about the ideas. Are her scores the same as yours?
 
 **7b** 🎧 11.2 Listen again and complete the sentences.
-1. I would ____ a smart pill if I ____ it was safe.
-2. If only a few people ____ afford them, that would give them an unfair advantage.
-3. If you ____ a little bit every day, then you would ____ confident.
-4. If everybody ____ a gift to a neighbour once a year, it wouldn't ____ the world's problems.
+1. I would `____` a smart pill if I `____` it was safe.
+2. If only a few people `____` afford them, that would give them an unfair advantage.
+3. If you `____` a little bit every day, then you would `____` confident.
+4. If everybody `____` a gift to a neighbour once a year, it wouldn't `____` the world's problems.
 
 **8** Look at the sentences above and answer the questions.
 1. Do they describe situations that are real or imaginary?
@@ -138,16 +138,16 @@ e From weeks to minutes
 
 > **Media milestones**
 >
-> **1** ____
+> **1** `____`
 > The first newspapers appeared in the 17th century, but ordinary people didn't use to buy them often because they were expensive. This changed in the 1850s with the invention of powerful printing presses, which could print 10,000 papers per hour. As a result, newspaper prices came down and more people could afford to buy them. Thanks to another new invention, the photograph, it was also the first time that newspapers contained pictures as well as ==articles==.
 >
-> **2** ____
+> **2** `____`
 > When a volcano erupted on the Pacific island of Krakatoa in 1883, it killed 36,000 people. It was one of the worst ==natural disasters== in history. It was also significant because it was the first time that news could travel around the world in minutes, using undersea electrical telegraph wires. Before the telegraph was invented, it used to take weeks for news to travel to a different continent. News of Abraham Lincoln's death, for example, took nearly two weeks to ==reach== Europe in 1865.
 >
-> **3** ____
+> **3** `____`
 > In the early 20th century, before televisions became popular, people used to go to the cinema to watch the news. Ten-minute films called 'news reels' contained moving images of four or five top news stories. The news reels were changed ==weekly==, not daily, so the news wasn't always ==up to date==. Nowadays, they are important as historical documents, as they provide the only audiovisual records of those times.
 >
-> **4** ____
+> **4** `____`
 > At the start of the 21st century, developments in smartphone technology and the growth of ==social media== like Twitter, Facebook and Instagram have completely changed the way that we get our news. Now anybody can ==report== news. This is sometimes called 'citizen journalism'. One of the first and most famous examples of it happened in New York in 2009 when a plane carrying 150 passengers landed in the Hudson River after a flock of birds flew into the plane's engine. People who saw the ==crash== posted comments and photos on Twitter and the news ==spread== around the world in minutes. Professional ==journalists== didn't arrive at the scene until 15 minutes later.
 >
 > (==слово== — в книге выделено жёлтым маркером)
@@ -163,11 +163,11 @@ b *Ordinary people didn't use to buy newspapers very often.*
 **6** Complete the rules in the Grammar focus box with the words *did, not* and *once*.
 
 > **GRAMMAR FOCUS — *used to***
-> - We use *used to* + infinitive to talk about habits and situations that were true in the past but are ¹ ____ true now.
+> - We use *used to* + infinitive to talk about habits and situations that were true in the past but are ¹ `____` true now.
 >   *It used to take weeks for news to travel to a different continent.*
-> - We can't use *used to* to talk about something which only happened ² ____.
+> - We can't use *used to* to talk about something which only happened ² `____`.
 >   *In 2009 a plane crashed in the Hudson river.* NOT ~~In 2009 a plane used to crash in the Hudson River.~~
-> - We use the auxiliary verb ³ ____ in negative sentences and questions.
+> - We use the auxiliary verb ³ `____` in negative sentences and questions.
 >   *In the past people didn't use to send texts. How did people use to get their news?*
 >
 > → Grammar Reference page 155 (см. ниже)
@@ -194,18 +194,18 @@ b *Ordinary people didn't use to buy newspapers very often.*
 ### Vocabulary & Speaking — the news
 
 **9** Complete the sentences. Use the highlighted words in exercise 4.
-1. The news you get on ____ sites such as Twitter is always ____.
-2. ____ like floods and forest fires affect thousands of people every year.
-3. I read a couple of interesting ____ in today's newspaper about science and technology.
-4. There was a car ____ on the motorway this morning, but nobody was hurt.
-5. A ____'s job is to find and ____ news as quickly and correctly as possible.
-6. How long did it take Apollo 11 to ____ the moon?
-7. International news ____ very slowly before the telegraph was invented.
-8. I used to read a newspaper every day. Now I read a ____ paper, on a Sunday.
+1. The news you get on `____` sites such as Twitter is always `____`.
+2. `____` like floods and forest fires affect thousands of people every year.
+3. I read a couple of interesting `____` in today's newspaper about science and technology.
+4. There was a car `____` on the motorway this morning, but nobody was hurt.
+5. A `____'s` job is to find and `____` news as quickly and correctly as possible.
+6. How long did it take Apollo 11 to `____` the moon?
+7. International news `____` very slowly before the telegraph was invented.
+8. I used to read a newspaper every day. Now I read a `____` paper, on a Sunday.
 
 **10** Complete the sentences to make them true for you. Then compare your ideas with a partner and ask each other questions to find out more.
 1. If I want up-to-date news I …
-2. I think ____ has very interesting articles.
+2. I think `____` has very interesting articles.
 3. I think/don't think ordinary people should report the news because …
 4. I sometimes/never use social media to share articles and photos with friends because …
 5. I read/don't read a weekly newspaper because …
@@ -235,8 +235,8 @@ a natural disasters · b man-made news events
 > [Фото: подводные статуи людей на морском дне — «Circle of Children» (круг из детей, держащихся за руки), «Grace Reef» (лежащая женская фигура в песке), коралловый риф с рыбами, водолаз]
 
 **2a** 🎧 11.3 Listen to some phrases from an interview about Jason de Caires Taylor. Complete the phrases.
-1. Why ____ there?
-2. ____ always loved …
+1. Why `____` there?
+2. `____` always loved …
 
 **2b** 🎧 11.4 Read and listen to the information in the Unlock the code box about common expressions.
 
@@ -316,10 +316,10 @@ a natural disasters · b man-made news events
 *You can set up a business, a company or a meeting.*
 
 **12a** `TASK` Write five sentences with a phrasal verb in each. The sentences should be true for you. Leave a gap for the phrasal verb.
-*I would like to ____ my own company one day.*
+*I would like to `____` my own company one day.*
 
 **12b** Work with a partner. Take turns to read your sentence and guess the missing phrasal verb. Ask follow-up questions.
-*A I would like to ____ my own company one day. / B Is it 'set up'? / A Yes. / B What kind of company would you like to set up?*
+*A I would like to `____` my own company one day. / B Is it 'set up'? / A Yes. / B What kind of company would you like to set up?*
 
 ---
 
@@ -346,14 +346,14 @@ a natural disasters · b man-made news events
 
 **3** 🎧 11.9 Complete the sentences using the words in the box. Then listen again and check your answers.
 `maybe` `take` `right` `disagree` `sure` `agree` `point` `views`
-1. No, I'm afraid I ____.
-2. Well, ____, yeah.
-3. That's a good ____.
-4. Yeah, I ____.
-5. I'm not ____ about that.
-6. I ____ your point, but …
-7. I don't have strong ____ on this.
-8. That's ____.
+1. No, I'm afraid I `____`.
+2. Well, `____`, yeah.
+3. That's a good `____`.
+4. Yeah, I `____`.
+5. I'm not `____` about that.
+6. I `____` your point, but …
+7. I don't have strong `____` on this.
+8. That's `____`.
 
 **4a** Match the phrases in exercise 3 to these functions.
 a expressing opinions · b agreeing · c disagreeing
@@ -516,18 +516,18 @@ g. Why do some countries think that the EU has too much power?
 **2b** Work with a partner and discuss the advantages and disadvantages of these changes.
 
 **3a** Complete these sentences with one word. The first letter is given.
-1. When there is h____ unemployment, many people are out of work.
-2. N____ disasters include floods and hurricanes.
-3. Many trees will be destroyed if there is a forest f____.
-4. Facebook and LinkedIn are examples of social m____.
-5. Global w____ is a big environmental problem.
-6. When there is unemployment, the government tries to c____ jobs.
-7. If there are problems with the banks, it can cause a f____ crisis.
-8. World h____ is an important problem: millions of people don't have enough to eat.
+1. When there is `h____` unemployment, many people are out of work.
+2. `N____` disasters include floods and hurricanes.
+3. Many trees will be destroyed if there is a forest `f____`.
+4. Facebook and LinkedIn are examples of social `m____`.
+5. Global `w____` is a big environmental problem.
+6. When there is unemployment, the government tries to `c____` jobs.
+7. If there are problems with the banks, it can cause a `f____` crisis.
+8. World `h____` is an important problem: millions of people don't have enough to eat.
 
 **3b** 🎧 11.13 Use phrases from exercise 3a to complete this news report. Then listen and check your answers.
-> The ¹ ____ in the woods of the northern provinces is the second ² ____ to affect the region after last June's floods. The area also has very ³ ____, with around 40% of under 30-year-olds out of work.
-> Yesterday, we heard that a multinational company has decided not to build a new factory here. People had hoped this would ⁴ ____ in the region. When they heard the news, many young people wrote angrily on ⁵ ____.
+> The ¹ `____` in the woods of the northern provinces is the second ² `____` to affect the region after last June's floods. The area also has very ³ `____`, with around 40% of under 30-year-olds out of work.
+> Yesterday, we heard that a multinational company has decided not to build a new factory here. People had hoped this would ⁴ `____` in the region. When they heard the news, many young people wrote angrily on ⁵ `____`.
 
 **3c** Work with a partner. Talk about a region in your country which has suffered natural or man-made problems.
 
@@ -542,11 +542,11 @@ g. Why do some countries think that the EU has too much power?
 
 **5a** 🎧 11.14 Listen to people agreeing and disagreeing with the statement below and complete their answers.
 > *We spend all day connected – by phone, on the internet, etc. People today find it difficult to be alone.*
-1. You know, this is probably ____.
-2. I'm ____, I don't really ____.
-3. In ____, young people in particular find it very hard to be alone.
-4. Yeah, I ____. I'm always on the phone or listening to something.
-5. I ____, we do spend more time in contact with people now, but we still have quiet moments.
+1. You know, this is probably `____`.
+2. I'm `____`, I don't really `____`.
+3. In `____`, young people in particular find it very hard to be alone.
+4. Yeah, I `____`. I'm always on the phone or listening to something.
+5. I `____`, we do spend more time in contact with people now, but we still have quiet moments.
 
 **5b** Work in a group and discuss the statement, using the phrases above.
 
@@ -584,10 +584,10 @@ The structure *if* + past tense + *would* is often called 'the second conditiona
 
 **2** Complete the second sentence with *if* + past tense + *would* so it has a similar meaning to the first.
 1. Unemployment is high so my friends don't have jobs. → *If unemployment wasn't high, my friends would have jobs.* (example)
-2. I don't like this programme – the topic isn't interesting. → I ____
-3. Politicians receive a lot of money and many people are angry about it. → If ____
-4. There are lots of social problems in this area so we don't enjoy living here. → We ____
-5. Farming is difficult because the weather changes a lot. → Farming ____
+2. I don't like this programme – the topic isn't interesting. → I `____`
+3. Politicians receive a lot of money and many people are angry about it. → If `____`
+4. There are lots of social problems in this area so we don't enjoy living here. → We `____`
+5. Farming is difficult because the weather changes a lot. → Farming `____`
 
 **3** Look at the cause and effect chart about the effects of providing clean water. Write a second conditional sentence to connect each cause and effect.
 1 everyone has clean water → 2 people don't drink from rivers → 3 fewer people get diseases → 4 hospitals are less crowded → 5 the cost of health care falls → 6 more is spent on education → 7 people do better jobs → 8 the economic situation improves
@@ -611,7 +611,7 @@ We use *used to* + infinitive to talk about regular actions and situations that 
 **Exercises**
 
 **1** Complete the article with *used to* and the verb in brackets.
-> Before people could print books and newspapers, information ¹ *used to pass* (pass) from person to person. Ordinary people ² ____ (get) their news from places like churches or mosques, and people ³ ____ (trust) words that came directly from another person. Most people ⁴ ____ (not travel) because roads ⁵ ____ (not be) safe for travellers, so market traders ⁶ ____ (take) stories with them as they went from town to town. Places that ⁷ ____ (not have) markets ⁸ ____ (get) information from singers or theatre groups and, in fact, important information ⁹ ____ (be) remembered through songs or short poems.
+> Before people could print books and newspapers, information ¹ *used to pass* (pass) from person to person. Ordinary people ² `____` (get) their news from places like churches or mosques, and people ³ `____` (trust) words that came directly from another person. Most people ⁴ `____` (not travel) because roads ⁵ `____` (not be) safe for travellers, so market traders ⁶ `____` (take) stories with them as they went from town to town. Places that ⁷ `____` (not have) markets ⁸ `____` (get) information from singers or theatre groups and, in fact, important information ⁹ `____` (be) remembered through songs or short poems.
 
 **2** Correct the mistakes in the highlighted sentences.
 1. I use to write for my university magazine. → *I used to* (example)

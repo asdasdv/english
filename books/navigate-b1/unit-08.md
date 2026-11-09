@@ -30,18 +30,18 @@
 **2b** 🎧 8.1 Listen to the programme and check your answers.
 
 **3** 🎧 8.2 Listen to the last part of the programme again and complete the sentences.
-1. Computers will soon be ____ to scan our brains and put our thoughts into words.
-2. They ____ be able to understand the thoughts, though.
-3. People with speech problems ____ be able to communicate just by thinking.
+1. Computers will soon be `____` to scan our brains and put our thoughts into words.
+2. They `____` be able to understand the thoughts, though.
+3. People with speech problems `____` be able to communicate just by thinking.
 
 **4** Read the Grammar focus box and complete the rules with the words *present* and *future*.
 
 > **GRAMMAR FOCUS — ability (*can, be able to*)**
 > - We use *can* and *be able to* to say that we have the ability to do something (we know how to do it).
-> - For ability in the ¹ ____ we use *can* or *be able to* + infinitive.
+> - For ability in the ¹ `____` we use *can* or *be able to* + infinitive.
 >   *Bilingual children can speak two languages. The brain is able to repair itself.*
 >   Note: In the present, *can* is more common than *be able to*.
-> - For ability in the ² ____ we use *will/might* + *be able to* + infinitive.
+> - For ability in the ² `____` we use *will/might* + *be able to* + infinitive.
 >   *People will be able to search the internet just by thinking.*
 >   NOT ~~In the future, scientists can understand the brain better.~~
 >
@@ -51,16 +51,16 @@
 
 > **Computers and the human brain**
 >
-> Which is smarter: a computer or a human brain? Even today's simplest computers ¹ ____ solve maths and other problems much faster than humans. However, they ² ____ use imagination or come up with new ideas. But what about the future – will computers ever ³ ____ think creatively, like humans? Will they ever ⁴ ____ know what salt tastes like or what pain feels like? Some scientists doubt it. They say that even a hundred years from now, computers ⁵ ____ do this. Others say that science is full of surprises so we ⁶ ____ predict now what will happen in the distant future.
+> Which is smarter: a computer or a human brain? Even today's simplest computers ¹ `____` solve maths and other problems much faster than humans. However, they ² `____` use imagination or come up with new ideas. But what about the future – will computers ever ³ `____` think creatively, like humans? Will they ever ⁴ `____` know what salt tastes like or what pain feels like? Some scientists doubt it. They say that even a hundred years from now, computers ⁵ `____` do this. Others say that science is full of surprises so we ⁶ `____` predict now what will happen in the distant future.
 >
-> Meanwhile, neuroscientists are using computers to help them understand the human brain better. In a new $1.6 billion project, the Human Brain Project, scientists from several countries will work together to create the world's first computer model of the human brain. The 'computer brain' ⁷ ____ operate 1,000 times faster than today's computers, and scientists ⁸ ____ 'fly around' inside it and learn more about how the brain works. They also hope they ⁹ ____ discover more about brain illnesses, such as Alzheimer's. Scientists might even ¹⁰ ____ learn more about where our thoughts and emotions come from.
+> Meanwhile, neuroscientists are using computers to help them understand the human brain better. In a new $1.6 billion project, the Human Brain Project, scientists from several countries will work together to create the world's first computer model of the human brain. The 'computer brain' ⁷ `____` operate 1,000 times faster than today's computers, and scientists ⁸ `____` 'fly around' inside it and learn more about how the brain works. They also hope they ⁹ `____` discover more about brain illnesses, such as Alzheimer's. Scientists might even ¹⁰ `____` learn more about where our thoughts and emotions come from.
 
 **6** Complete the sentences with *can, can't* and *be able to* and your own ideas. Then compare your sentences with a partner.
 1. In my opinion, *men can read maps* better than women. (example)
-2. In general, women ____ better than men.
-3. Scientists might ____ one day.
-4. I won't ____ this year.
-5. I hope that ____ soon.
+2. In general, women `____` better than men.
+3. Scientists might `____` one day.
+4. I won't `____` this year.
+5. I hope that `____` soon.
 
 ### Vocabulary & Speaking — skills and abilities
 
@@ -205,12 +205,12 @@ In Shanghai …
 **8b** Work with a partner. Are any of the things above true in your country?
 
 **9** Complete the sentences about the education system in your country. Then compare your answers with a partner.
-1. Children ____ wear a school uniform.
-2. Students ____ use mobile phones in class.
-3. Parents ____ pay for school meals.
-4. All students ____ study English.
-5. Schools ____ offer classes in PE.
-6. Students ____ wear jewellery.
+1. Children `____` wear a school uniform.
+2. Students `____` use mobile phones in class.
+3. Parents `____` pay for school meals.
+4. All students `____` study English.
+5. Schools `____` offer classes in PE.
+6. Students `____` wear jewellery.
 
 **10a** `TASK` Work in a group. Write some rules for a perfect education system.
 *Students can use mobile phones and tablets for studying.*
@@ -235,8 +235,8 @@ In Shanghai …
 2. Why do you like it?
 
 **2a** 🎧 8.5 Listen and complete these sentences.
-1. They ____ when it started to snow.
-2. This ____ chocolate.
+1. They `____` when it started to snow.
+2. This `____` chocolate.
 
 **2b** 🎧 8.6 Read and listen to the information in the Unlock the code box about connected speech.
 
@@ -248,12 +248,12 @@ In Shanghai …
 >   *let's leave* sounds like *letsleave* /letsliːv/
 
 **2c** 🎧 8.7 Listen and write the words you hear.
-1. He likes the ____.
-2. You can't ____ in the house.
-3. It ____ house.
-4. I ____ because it ____.
-5. Be careful, ____.
-6. She ____ me presents.
+1. He likes the `____`.
+2. You can't `____` in the house.
+3. It `____` house.
+4. I `____` because it `____`.
+5. Be careful, `____`.
+6. She `____` me presents.
 
 > (Тексты треков 8.5 и 8.7 в книге не напечатаны — ИИ может продиктовать похожие фразы сам.)
 
@@ -267,12 +267,12 @@ a happiness · b blossom · c octopus · d tomorrow · e care · f snow · g pro
 **4b** 🎧 8.8 Listen again and check your answers.
 
 **5** 🎧 8.9 Listen and complete some sentences from the listening using between one and three words in each space.
-a. Then ¹ ____ I was ² ____ all the new words we'd learnt that day ³ ____.
-b. Snow – ⁴ ____ the quiet snow world. It's ⁵ ____ clean ⁶ ____ freezing weather.
-c. It's ⁷ ____ the first words that I ⁸ ____ in English.
-d. It seems ⁹ ____ possibilities leading to a bright future.
-e. ¹⁰ ____ short and simple word, but it ¹¹ ____.
-f. It ¹² ____ of young ¹³ ____ crisp, sunny spring mornings.
+a. Then ¹ `____` I was ² `____` all the new words we'd learnt that day ³ `____`.
+b. Snow – ⁴ `____` the quiet snow world. It's ⁵ `____` clean ⁶ `____` freezing weather.
+c. It's ⁷ `____` the first words that I ⁸ `____` in English.
+d. It seems ⁹ `____` possibilities leading to a bright future.
+e. ¹⁰ `____` short and simple word, but it ¹¹ `____`.
+f. It ¹² `____` of young ¹³ `____` crisp, sunny spring mornings.
 
 **6** Work in a group and discuss the questions.
 1. Which of the words in exercise 3 do you like best? Why?
@@ -312,24 +312,24 @@ f something going wrong
 
 **10** Complete the questionnaire with *do* or *make*.
 1. Do you find it easy to …?
-   - ____ friends
-   - ____ nothing
+   - `____` friends
+   - `____` nothing
 2. Have you ever …?
-   - ____ an interesting course
-   - ____ a big mistake
-   - ____ very well at something
-   - ____ a delicious meal
-   - ____ an exam
+   - `____` an interesting course
+   - `____` a big mistake
+   - `____` very well at something
+   - `____` a delicious meal
+   - `____` an exam
 3. Do you have to …?
-   - ____ lots of phone calls at work
-   - ____ homework after every class
+   - `____` lots of phone calls at work
+   - `____` homework after every class
 4. Do you know anyone who …?
-   - has ____ a lot of money
-   - can't ____ a decision
-   - ____ a job they love
+   - has `____` a lot of money
+   - can't `____` a decision
+   - `____` a job they love
 5. How much …?
-   - housework do you ____
-   - noise do your neighbours ____
+   - housework do you `____`
+   - noise do your neighbours `____`
 
 **11a** `TASK` Work in a group and take turns to ask each other the questions in exercise 10. Find out more information by asking questions with *when, why, who, how, what* and *where*.
 
@@ -352,13 +352,13 @@ f something going wrong
 **2** 🎧 8.11 Listen to three conversations and match each conversation to one of the pictures. What is the problem?
 
 **3** 🎧 8.12 Listen and complete the expressions.
-1. You're ____ up.
-2. Could you ____ that, please?
-3. Please could you speak ____?
-4. What does she ____ by 'the literature'?
-5. Sorry, I'm a bit ____.
-6. Sorry, what did you ____?
-7. It's too ____ in here.
+1. You're `____` up.
+2. Could you `____` that, please?
+3. Please could you speak `____`?
+4. What does she `____` by 'the literature'?
+5. Sorry, I'm a bit `____`.
+6. Sorry, what did you `____`?
+7. It's too `____` in here.
 
 **4a** Match the expressions in exercise 3 to these functions.
 a asking someone to repeat something
@@ -370,11 +370,11 @@ e explaining the problem
 **4b** Look at the audioscript on page 162–3 (см. Audioscripts → 8.11). Add the expressions in *italics* to the functions in exercise 4a.
 
 **5a** Work with a partner. Complete the two-line conversations with suitable expressions from the Language for speaking box. Sometimes more than one expression is possible.
-1. A ____ / B I said I'll arrive at 11.
-2. A ____ / B Sorry, I'm on the train.
-3. A ____ / B Never mind, I'll tell you later.
-4. A ____ / B I mean there's a small problem, but nothing serious.
-5. A ____ / B Yes, I'll explain everything when you get here.
+1. A `____` / B I said I'll arrive at 11.
+2. A `____` / B Sorry, I'm on the train.
+3. A `____` / B Never mind, I'll tell you later.
+4. A `____` / B I mean there's a small problem, but nothing serious.
+5. A `____` / B Yes, I'll explain everything when you get here.
 
 **5b** Practise saying the expressions and responses with your partner.
 
@@ -407,8 +407,8 @@ e explaining the problem
 
 > **Form A**
 > YOU SHOULD COMPLETE THIS FORM IF YOU ARE COMING TO THE UK AS A STUDENT VISITOR.
-> What is the main purpose of your visit to the UK? ____
-> How long do you intend to stay in the UK? ____
+> What is the main purpose of your visit to the UK? `____`
+> How long do you intend to stay in the UK? `____`
 > **PART 1: ABOUT YOU**
 > 1 **Title** · 2 **Given name(s)** · 3 **Family name** · 4 **Date of birth** (**dd/mm/yyyy**) · 5 **Sex** Put a cross ✗ in the relevant box: Male / Female · 6 **Place of birth** · 7 **Nationality** · 8 **Marital status?** Put a cross ✗ in the box: Single / Married / Divorced · 9 **Occupation**
 > **PART 2: YOUR CONTACT DETAILS**
@@ -514,11 +514,11 @@ e explaining the problem
 **1b** Work in a group. What fact do you find the most surprising? Do you know any other brain facts?
 
 **2a** Look at these rules for a language class. Write sentences with the same meaning using *have to/don't have to, can/can't* or *must/mustn't*.
-1. It's not necessary to buy the coursebook. → You ____ buy the coursebook.
-2. It's important to be in class by 10.00 a.m. → We ____ be in class by 10.00 a.m.
-3. It's OK to check vocabulary using your mobile phone. → You ____ check vocabulary using your mobile phone.
-4. Don't speak in your own language. Use English! → We ____ speak in our own language. We ____ use English.
-5. You decide if you want to bring a dictionary to class. It's not obligatory. → You ____ bring a dictionary to class.
+1. It's not necessary to buy the coursebook. → You `____` buy the coursebook.
+2. It's important to be in class by 10.00 a.m. → We `____` be in class by 10.00 a.m.
+3. It's OK to check vocabulary using your mobile phone. → You `____` check vocabulary using your mobile phone.
+4. Don't speak in your own language. Use English! → We `____` speak in our own language. We `____` use English.
+5. You decide if you want to bring a dictionary to class. It's not obligatory. → You `____` bring a dictionary to class.
 
 **2b** Work with a partner. Write some of the rules of your language class.
 
@@ -536,7 +536,7 @@ e explaining the problem
 **4a** Complete the text with words from the box.
 `degree` `do well in` `education` `grades` `maths` `qualifications` `take exams`
 
-> Scotland is part of the United Kingdom, but has a different ¹ ____ system from England. There are also differences between English and Scottish ² ____. In both countries, children ³ ____ at 16. In Scotland, pupils take National 4/5 Exams, normally in eight subjects including English and ⁴ ____. Children then study for one year to prepare for the next exams, called 'Highers'. Teenagers who ⁵ ____ their Highers and get good ⁶ ____ can start university in Scotland at 17. However, many students stay at school to do 'Advanced Highers'. This is essential if you want to do a ⁷ ____ at an English university.
+> Scotland is part of the United Kingdom, but has a different ¹ `____` system from England. There are also differences between English and Scottish ² `____`. In both countries, children ³ `____` at 16. In Scotland, pupils take National 4/5 Exams, normally in eight subjects including English and ⁴ `____`. Children then study for one year to prepare for the next exams, called 'Highers'. Teenagers who ⁵ `____` their Highers and get good ⁶ `____` can start university in Scotland at 17. However, many students stay at school to do 'Advanced Highers'. This is essential if you want to do a ⁷ `____` at an English university.
 
 **4b** Work with a partner. Tell your partner about school exams in your country.
 
@@ -580,11 +580,11 @@ We use *can* and *be able to* to say that something is or isn't possible or to t
 
 **1** Complete the sentences about ability or possibility in the future.
 1. They can't fix the TV today, but they *will be able to* fix it tomorrow. (definite) (example)
-2. It's too dark to read the map now, but we ____ read it in the morning. (definite)
-3. I can't speak Polish now, but I ____ in the future. (possible)
-4. Stefan can take care of me now, but he ____ take care of me when I'm 90. (possible)
-5. We can't help you now, but we ____ later. (definite)
-6. I can remember the dates now, but I ____ remember them in the test. (possible)
+2. It's too dark to read the map now, but we `____` read it in the morning. (definite)
+3. I can't speak Polish now, but I `____` in the future. (possible)
+4. Stefan can take care of me now, but he `____` take care of me when I'm 90. (possible)
+5. We can't help you now, but we `____` later. (definite)
+6. I can remember the dates now, but I `____` remember them in the test. (possible)
 
 **2** Write sentences about present or future ability. Use *can* where possible.
 1. you / remember any good jokes ? → *Can you remember any good jokes?* (example)
@@ -596,9 +596,9 @@ We use *can* and *be able to* to say that something is or isn't possible or to t
 
 **3** Complete the interview with a scientist, Dr Evans, about brain science. Use *can/can't* or *will/won't be able to*.
 > **Interviewer** ¹ *Will scientists be able to* (scientists) understand how the human brain works one day? (example)
-> **Dr Evans** Well, we already know that our thoughts follow tiny paths in our brain. Scientists probably ² ____ explore them all, but they ³ ____ understand some things already. For example, they know all our brains have different paths. We ⁴ ____ see paths in men's brains that are different in female brains. This means we ⁵ ____ predict people's decisions.
-> **Interviewer** ⁶ ____ (I) read other people's thoughts in the future, without talking?
-> **Dr Evans** Well, a machine already exists that ⁷ ____ predict a simple decision 20 seconds before a person makes it. Also, it ⁸ ____ tell us the word a person is thinking of. But in the future I think it probably ⁹ ____ understand human thoughts in much detail.
+> **Dr Evans** Well, we already know that our thoughts follow tiny paths in our brain. Scientists probably ² `____` explore them all, but they ³ `____` understand some things already. For example, they know all our brains have different paths. We ⁴ `____` see paths in men's brains that are different in female brains. This means we ⁵ `____` predict people's decisions.
+> **Interviewer** ⁶ `____` (I) read other people's thoughts in the future, without talking?
+> **Dr Evans** Well, a machine already exists that ⁷ `____` predict a simple decision 20 seconds before a person makes it. Also, it ⁸ `____` tell us the word a person is thinking of. But in the future I think it probably ⁹ `____` understand human thoughts in much detail.
 
 ### 8.2 Obligation, necessity and permission (*must, have to, can*)
 
@@ -630,21 +630,21 @@ We use *can* to talk about permission.
 
 **1** Complete the information about Montessori schools. Use *can, have to, don't have to* or *mustn't*.
 1. Children *can* learn anything they want: to put on clothes, to prepare food, etc. (example)
-2. They ____ do any class tests, because they learn at different speeds.
-3. Children ____ learn to read or do maths when they are ready, not at a certain age.
-4. The teachers ____ shout or even speak angrily.
-5. Teachers ____ teach all the time because the children usually learn by themselves.
-6. Children ____ ask an adult for things because the cupboards are close to the floor.
-7. The students ____ study for a minimum of three hours in the morning, with no break.
-8. Children ____ have a timetable because they choose what they do and when.
+2. They `____` do any class tests, because they learn at different speeds.
+3. Children `____` learn to read or do maths when they are ready, not at a certain age.
+4. The teachers `____` shout or even speak angrily.
+5. Teachers `____` teach all the time because the children usually learn by themselves.
+6. Children `____` ask an adult for things because the cupboards are close to the floor.
+7. The students `____` study for a minimum of three hours in the morning, with no break.
+8. Children `____` have a timetable because they choose what they do and when.
 
 **2** Complete the second sentence so it has a similar meaning to the first, using *can/can't, (don't) have to* or *must/mustn't*.
 1. Don't work too hard! → You *mustn't* work too hard. (example)
-2. Homework days are Monday, Wednesday and Friday. → Students ____ do homework on Tuesday and Thursday.
-3. Always take off your coats in class, children. → The children ____ take off their coats in class.
-4. It's necessary to have a degree before you can do a Bachelor's. → Bachelors' students ____ have a degree.
-5. Older students are welcome at our university. → Older students ____ come to our university.
-6. We do not accept PhD applications after June. → You ____ apply for a PhD after June.
+2. Homework days are Monday, Wednesday and Friday. → Students `____` do homework on Tuesday and Thursday.
+3. Always take off your coats in class, children. → The children `____` take off their coats in class.
+4. It's necessary to have a degree before you can do a Bachelor's. → Bachelors' students `____` have a degree.
+5. Older students are welcome at our university. → Older students `____` come to our university.
+6. We do not accept PhD applications after June. → You `____` apply for a PhD after June.
 
 **3** Write the sentences and questions about obligation, necessity and permission.
 1. I / remember to give Mr Simons a card → *I must remember to give Mr Simons a card.* (example)

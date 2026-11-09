@@ -18,14 +18,14 @@
 [Фото: a) жареные спринг-роллы с соусом; b) шоколадный торт с глазурью; c) булочки-сконы с джемом и сливками; d) тушёное мясо с овощами в глиняной посуде]
 
 **3** 🎧 10.1 Listen again and complete the sentences using between one and three words.
-1. **It's covered with** ____ which has a nice, bitter **taste**.
-2. **It's often served with** ____.
-3. **It's a kind of** stew … **It's made with** ____ lamb.
-4. The tagine has some ____ in it, so **it tastes** ____.
-5. The sauce has ____ in it to make it sour.
-6. **They are served as part of** a meal or ____.
-7. **It's a sort of** cake, but ____ than a cake.
-8. **You can eat them** ____ temperature.
+1. **It's covered with** `____` which has a nice, bitter **taste**.
+2. **It's often served with** `____`.
+3. **It's a kind of** stew … **It's made with** `____` lamb.
+4. The tagine has some `____` in it, so **it tastes** `____`.
+5. The sauce has `____` in it to make it sour.
+6. **They are served as part of** a meal or `____`.
+7. **It's a sort of** cake, but `____` than a cake.
+8. **You can eat them** `____` temperature.
 
 **4** Write the words from the box in the correct column in the table.
 `baked` `bitter` `boiled` `dessert` `fried` `herbs` `honey` `hot/spicy` `lamb` `mild` `plain` `raw` `sauce` `savoury` `snack` `sour` `spices` `stew` `sweet` `thick`
@@ -92,15 +92,15 @@
 `become` `cook` `eat (×3)` `know` `share` `spend` `take` `talk` `watch`
 
 > **Are you a foodie?**
-> 1. Do you prefer ____ home-cooked food or café/restaurant food?
-> 2. Are you good at ____?
-> 3. Is there any food that you avoid ____ because it's unhealthy?
-> 4. Would you be happy to try a new dish without ____ what was in it?
-> 5. Is ____ photos of your food in restaurants and ____ them with friends strange, or normal?
-> 6. When your food arrives at the table, do you stop ____ and concentrate on ____ it?
-> 7. Do you enjoy ____ cookery programmes on TV?
-> 8. Have you ever considered ____ a vegetarian?
-> 9. Is ____ a lot of money on a meal wrong, when millions of people don't have enough to eat?
+> 1. Do you prefer `____` home-cooked food or café/restaurant food?
+> 2. Are you good at `____`?
+> 3. Is there any food that you avoid `____` because it's unhealthy?
+> 4. Would you be happy to try a new dish without `____` what was in it?
+> 5. Is `____` photos of your food in restaurants and `____` them with friends strange, or normal?
+> 6. When your food arrives at the table, do you stop `____` and concentrate on `____` it?
+> 7. Do you enjoy `____` cookery programmes on TV?
+> 8. Have you ever considered `____` a vegetarian?
+> 9. Is `____` a lot of money on a meal wrong, when millions of people don't have enough to eat?
 
 **11b** Why is the *-ing* form used in each question? Write S if it is the subject of a sentence, V if it is the object of a verb and P if it is the object of a preposition.
 
@@ -121,14 +121,14 @@
 **1a** Look at the photos and complete the table with a word or phrase from the box.
 `apple juice` `chocolates` `frozen peas` `lemonade` `olives` `sparkling water` `tomatoes` `toothpaste`
 [Фото: бутылка воды, пакет горошка, банка лимонада, консервная банка томатов, тюбик пасты, стеклянная банка оливок, коробка конфет, пакет сока]
-1. a box of ____
-2. a can of ____
-3. a packet of ____
-4. a tin of ____
-5. a bottle of ____
-6. a tube of ____
-7. a jar of ____
-8. a carton of ____
+1. a box of `____`
+2. a can of `____`
+3. a packet of `____`
+4. a tin of `____`
+5. a bottle of `____`
+6. a tube of `____`
+7. a jar of `____`
+8. a carton of `____`
 
 **1b** Think of one more thing that can go in each type of container and add it to the table in exercise 1a.
 
@@ -155,10 +155,10 @@ d the future of cans
 e the reason why cans were invented
 
 **6** 🎧 10.4 Listen again and complete the sentences.
-1. Millions of years ago, water was kept in dried ____ skins and coconut shells.
-2. Cans were invented in the year ____ by a French chef.
-3. The first cans were used by ____.
-4. These days more than ____ cans are produced every year in the UK.
+1. Millions of years ago, water was kept in dried `____` skins and coconut shells.
+2. Cans were invented in the year `____` by a French chef.
+3. The first cans were used by `____`.
+4. These days more than `____` cans are produced every year in the UK.
 
 **7** Look at sentences a–c and answer the questions.
 a *The first cans were used by soldiers.*
@@ -174,8 +174,8 @@ c *The first 'safe' can opener was invented in 1925.*
 >   1. We use the active when we want to focus on the person or thing (the agent) that does the action. *A French chef invented the can in 1810.*
 >   2. We use the passive when we want to focus on the person or thing that the action happens to. *The first can was invented by a French chef in 1810.*
 > - We often use the passive when we don't know who the agent is, or when it is obvious or not important. *Over 18 billion cans are produced every year.* (It's not important who produces them.)
-> - We form the passive with the verb ¹ ____ (*is, am, was*, etc.) and the past participle (*made, grown*, etc.).
-> - If we want to say who does or did an action (the agent), we use the preposition ² ____. *The first cans were used by soldiers.*
+> - We form the passive with the verb ¹ `____` (*is, am, was*, etc.) and the past participle (*made, grown*, etc.).
+> - If we want to say who does or did an action (the agent), we use the preposition ² `____`. *The first cans were used by soldiers.*
 >
 > → Grammar Reference page 153 (см. ниже)
 
@@ -185,15 +185,15 @@ c *The first 'safe' can opener was invented in 1925.*
 
 > **Canned Dreams** (Reviews → Entertainment → Film)
 >
-> In the film *Canned Dreams* by Finnish director Katja Gauriloff, we ¹ ____ (learn) there's nothing simple about a can of ravioli.
+> In the film *Canned Dreams* by Finnish director Katja Gauriloff, we ¹ `____` (learn) there's nothing simple about a can of ravioli.
 >
-> As we watch the film, we ² ____ (take) on an amazing 30,000-kilometre journey through the eight countries where ravioli's main ingredients ³ ____ (come) from.
+> As we watch the film, we ² `____` (take) on an amazing 30,000-kilometre journey through the eight countries where ravioli's main ingredients ³ `____` (come) from.
 >
-> The wheat ⁴ ____ (grow) in Ukraine. The tomatoes in the sauce ⁵ ____ (grow) in Portugal. The filling inside the ravioli ⁶ ____ (make) of meat from Denmark and Poland. The eggs for the pasta come from France and the olive oil is from Italy. All the ingredients ⁷ ____ (take) to a factory in France, where the final product ⁸ ____ (prepare) and then put in cans. These aluminium cans are made from bauxite, which is mined in Brazil. Then the cans of ravioli ⁹ ____ (transport) to a supermarket shelf in Finland.
+> The wheat ⁴ `____` (grow) in Ukraine. The tomatoes in the sauce ⁵ `____` (grow) in Portugal. The filling inside the ravioli ⁶ `____` (make) of meat from Denmark and Poland. The eggs for the pasta come from France and the olive oil is from Italy. All the ingredients ⁷ `____` (take) to a factory in France, where the final product ⁸ `____` (prepare) and then put in cans. These aluminium cans are made from bauxite, which is mined in Brazil. Then the cans of ravioli ⁹ `____` (transport) to a supermarket shelf in Finland.
 >
-> The film focuses on the people who ¹⁰ ____ (produce) the ingredients. For each ingredient, Gauriloff interviews one or two workers and we hear all about their lives and dreams. Some enjoy their work. Others ¹¹ ____ (talk) about their hopes for a better life.
+> The film focuses on the people who ¹⁰ `____` (produce) the ingredients. For each ingredient, Gauriloff interviews one or two workers and we hear all about their lives and dreams. Some enjoy their work. Others ¹¹ `____` (talk) about their hopes for a better life.
 >
-> Gauriloff says her aim isn't to make us feel guilty about the difficult conditions for the workers, or about the environmental cost of so much transportation. Instead, she ¹² ____ (want) to show us how much human work goes into producing a can of food which sells for under $2.
+> Gauriloff says her aim isn't to make us feel guilty about the difficult conditions for the workers, or about the environmental cost of so much transportation. Instead, she ¹² `____` (want) to show us how much human work goes into producing a can of food which sells for under $2.
 >
 > [Постер фильма CANNED DREAMS — консервная банка на красном фоне]
 
@@ -302,9 +302,9 @@ c *The first 'safe' can opener was invented in 1925.*
 
 **10a** Complete the questions using the words in **bold** in exercise 9a. Then write a or b in the brackets to show which meaning.
 1. Is there anything you don't mind eating/drinking when it's *past* (*a*) its sell-by date? What? (example)
-2. Can you think of another ____ ( ) that supermarkets persuade you to spend more money?
-3. Would you like to have a healthier ____ ( )?
-4. How often do you need to ____ ( ) your mobile?
+2. Can you think of another `____` ( ) that supermarkets persuade you to spend more money?
+3. Would you like to have a healthier `____` ( )?
+4. How often do you need to `____` ( ) your mobile?
 
 **10b** Ask and answer the questions with a partner.
 
@@ -323,14 +323,14 @@ c *The first 'safe' can opener was invented in 1925.*
 4. What things can go wrong when you go to a restaurant (food, service, bill, etc.)?
 
 **2** 🎧 10.6 Listen to five conversations in which people have a problem in a restaurant. For each conversation, decide if the restaurant (R) or the customer (C) is at fault.
-1 ____ 2 ____ 3 ____ 4 ____ 5 ____
+1 `____` 2 `____` 3 `____` 4 `____` 5 `____`
 
 **3a** 🎧 10.6 Listen again and complete the phrases from the conversations.
-Conversation 1: 1 ____ you ____ bring me a cloth? · 2 Don't worry. It's not ____.
-Conversation 2: 3 There ____ be a mistake … · 4 You've ____ for two coffees … · 5 I'm ____ sorry.
-Conversation 3: 6 I ____ apologize.
-Conversation 4: 7 Would ____ waiting …? · 8 ____ about it.
-Conversation 5: 9 I'm ____ I can't eat this … · 10 I'd ____ something else, please.
+Conversation 1: 1 `____` you `____` bring me a cloth? · 2 Don't worry. It's not `____`.
+Conversation 2: 3 There `____` be a mistake … · 4 You've `____` for two coffees … · 5 I'm `____` sorry.
+Conversation 3: 6 I `____` apologize.
+Conversation 4: 7 Would `____` waiting …? · 8 `____` about it.
+Conversation 5: 9 I'm `____` I can't eat this … · 10 I'd `____` something else, please.
 
 **3b** 🎧 10.7 Listen to the phrases again and repeat them.
 
@@ -408,11 +408,11 @@ Conversation 5: 9 I'm ____ I can't eat this … · 10 I'd ____ something else, p
 [Фото: улица Корейского квартала в Нью-Йорке с вывесками; корейские блюда на столе]
 
 **1** Complete the sentences with a nationality word so they are true for you. Compare your sentences with a partner.
-1. I've never had ____ food.
-2. I tried eating ____ food once, and I hated it.
-3. There are lots of ____ restaurants in my city.
-4. ____ food is usually quite expensive in my country.
-5. I think that ____ food is very spicy.
+1. I've never had `____` food.
+2. I tried eating `____` food once, and I hated it.
+3. There are lots of `____` restaurants in my city.
+4. `____` food is usually quite expensive in my country.
+5. I think that `____` food is very spicy.
 
 **2** Look at the photos. Where is this? What sort of food are they eating?
 
@@ -443,16 +443,16 @@ f. Some people add herbs to make Japchae sweeter.
 **1** Complete the text with the active or passive form of the verb in brackets, in the present or past simple.
 
 > **A multibillion-dollar industry**
-> Bottled water is a multibillion-dollar industry. Fifty billion litres ¹ ____ (consume) globally every year. But when bottled water ² ____ (first bring) onto the market, nobody ³ ____ (want) to buy it. However, that changed in the late 1980s when water ⁴ ____ (sell) in PET bottles. PET (polyethylene terephthalate) is a kind of strong, light and safe plastic. It ⁵ ____ (make) from petroleum and it ⁶ ____ (now use) for the packaging of many different products, from soap to ready meals. Around this time, we ⁷ ____ (also tell) by the World Health Organization that we ⁸ ____ (need) to drink about 2 litres of water a day. This was great news for the bottled water industry and, between 1990 and 2000, the sales of bottled water doubled.
+> Bottled water is a multibillion-dollar industry. Fifty billion litres ¹ `____` (consume) globally every year. But when bottled water ² `____` (first bring) onto the market, nobody ³ `____` (want) to buy it. However, that changed in the late 1980s when water ⁴ `____` (sell) in PET bottles. PET (polyethylene terephthalate) is a kind of strong, light and safe plastic. It ⁵ `____` (make) from petroleum and it ⁶ `____` (now use) for the packaging of many different products, from soap to ready meals. Around this time, we ⁷ `____` (also tell) by the World Health Organization that we ⁸ `____` (need) to drink about 2 litres of water a day. This was great news for the bottled water industry and, between 1990 and 2000, the sales of bottled water doubled.
 
 **2a** Complete the sentences with a verb from the box in the *-ing* form.
 `buy` `drink` `get` `pay` `protect` `spend`
-1. I enjoy ____ bottled water because it tastes purer than tap water.
-2. I worry about ____ ill from tap water.
-3. ____ money for something you can get for free is crazy.
-4. I avoid ____ bottled water because the bottles cause pollution.
-5. When I'm really thirsty, I don't think about ____ the environment.
-6. ____ money on bottled water is wrong when many people don't have clean water.
+1. I enjoy `____` bottled water because it tastes purer than tap water.
+2. I worry about `____` ill from tap water.
+3. `____` money for something you can get for free is crazy.
+4. I avoid `____` bottled water because the bottles cause pollution.
+5. When I'm really thirsty, I don't think about `____` the environment.
+6. `____` money on bottled water is wrong when many people don't have clean water.
 
 **2b** Work with a partner. Which sentences do you agree with?
 
@@ -471,9 +471,9 @@ f. Some people add herbs to make Japchae sweeter.
 **4b** Work in a group. Describe your favourite savoury and sweet snack.
 
 **5a** Use the same word to complete each pair of sentences.
-1. a There are two biscuits ____, one for you and one for me. · b The car park's on the ____ of the station.
-2. a It's a long ____ to the nearest shop. · b Running is a good ____ to get fit.
-3. a The film's very ____. It'll make you laugh. · b This chicken smells ____. We should throw it away.
+1. a There are two biscuits `____`, one for you and one for me. · b The car park's on the `____` of the station.
+2. a It's a long `____` to the nearest shop. · b Running is a good `____` to get fit.
+3. a The film's very `____`. It'll make you laugh. · b This chicken smells `____`. We should throw it away.
 
 **5b** Work with a partner. Write two more pairs of sentences like the ones in exercise 5a. Choose from the words in the box.
 `pretty` `past` `charge` `figure` `mark` `clear`
@@ -514,7 +514,7 @@ We also use the *-ing* form after these common verbs: *imagine, keep, go, stop, 
 
 **1** Complete the article with verbs from the box. Use the *-ing* form.
 `put` `keep` `eat` `serve` `drink` `bake` `buy`
-> Many of us have a habit of ¹ *putting* (example) old food in the bin. But ² ____ some foods after the date on the packet is safe. For example, ³ ____ crisps to friends a month after the 'best before' date is not a problem. You can make them tasty again by ⁴ ____ them in the oven with some oil! You can eat old chocolate too, and you can eat eggs 4–5 weeks after ⁵ ____ them, but avoid ⁶ ____ them above 5°C. And what about milk? Most of us hate ⁷ ____ sour milk, but it probably won't hurt you!
+> Many of us have a habit of ¹ *putting* (example) old food in the bin. But ² `____` some foods after the date on the packet is safe. For example, ³ `____` crisps to friends a month after the 'best before' date is not a problem. You can make them tasty again by ⁴ `____` them in the oven with some oil! You can eat old chocolate too, and you can eat eggs 4–5 weeks after ⁵ `____` them, but avoid ⁶ `____` them above 5°C. And what about milk? Most of us hate ⁷ `____` sour milk, but it probably won't hurt you!
 
 **2** Write a single sentence with the same meaning. Use an *-ing* form.
 1. I cooked with my daughter yesterday. It was fun. → *Cooking with my daughter was fun.* (example)
@@ -573,7 +573,7 @@ In passive sentences it is often not necessary to give information about the age
 6. often / not / is / served / dinner / 10 p.m. / before
 
 **3** Complete the article with the passive form of the verbs in brackets.
-> Putting mineral water into bottles is quick. When the water comes out of the ground, it ¹ *is taken* (take) just a few metres to a 'bottling hall', where clean bottles ² ____ (fill) with the water. This ³ ____ (do) by a machine. A few seconds later, the plastic tops ⁴ ____ (put) on the bottles by the same machine. Next, each bottle ⁵ ____ (dry) so labels can be stuck on easily. After that, the bottles ⁶ ____ (pack) into trays and then they ⁷ ____ (wrap), before the cases of water ⁸ ____ (deliver) to customers.
+> Putting mineral water into bottles is quick. When the water comes out of the ground, it ¹ *is taken* (take) just a few metres to a 'bottling hall', where clean bottles ² `____` (fill) with the water. This ³ `____` (do) by a machine. A few seconds later, the plastic tops ⁴ `____` (put) on the bottles by the same machine. Next, each bottle ⁵ `____` (dry) so labels can be stuck on easily. After that, the bottles ⁶ `____` (pack) into trays and then they ⁷ `____` (wrap), before the cases of water ⁸ `____` (deliver) to customers.
 
 ---
 
@@ -581,14 +581,14 @@ In passive sentences it is often not necessary to give information about the age
 
 ### 10.1 Exercise 12 (All students, p. 129)
 Use a verb + *-ing* form to complete the sentences with your own ideas.
-1. I could never give up ____.
-2. In my view, ____ is one of life's greatest pleasures.
-3. I've read that ____ is a very unhealthy thing to do.
-4. I'm totally against ____.
-5. I can't think of anything more boring than ____.
-6. People tell me I'm good at ____.
-7. I find ____ very relaxing.
-8. I'm really looking forward to ____ one day.
+1. I could never give up `____`.
+2. In my view, `____` is one of life's greatest pleasures.
+3. I've read that `____` is a very unhealthy thing to do.
+4. I'm totally against `____`.
+5. I can't think of anything more boring than `____`.
+6. People tell me I'm good at `____`.
+7. I find `____` very relaxing.
+8. I'm really looking forward to `____` one day.
 
 ### 10.2 Exercise 13 — Student A (p. 129)
 **a** Make present simple or past simple passive questions using the prompts below.

@@ -46,12 +46,12 @@
 
 **6** 🎧 12.1 Listen again and complete the notes.
 > **History of open-plan offices**
-> First open-plan offices appeared in ¹ ____ at the end of the ² ____ century.
-> Aim: to help workers to communicate and share ³ ____.
+> First open-plan offices appeared in ¹ `____` at the end of the ² `____` century.
+> Aim: to help workers to communicate and share ³ `____`.
 > **Noise in open-plan offices**
-> Scientists say it's impossible to understand more than ⁴ ____ conversations at same time. Research shows ⁵ ____% less work is produced in noisy open-plan offices.
-> Another problem: some offices are too ⁶ ____ for private conversation.
-> Solution can be 'pink noise'. Sounds like ⁷ ____ in the trees or falling rain.
+> Scientists say it's impossible to understand more than ⁴ `____` conversations at same time. Research shows ⁵ `____`% less work is produced in noisy open-plan offices.
+> Another problem: some offices are too ⁶ `____` for private conversation.
+> Solution can be 'pink noise'. Sounds like ⁷ `____` in the trees or falling rain.
 
 **7** Work in a group. Think of solutions to the problems of open-plan offices. Present your ideas to the class.
 
@@ -74,17 +74,17 @@ b *I've worked in this office for five years.*
 > → Grammar Reference page 156 (см. ниже)
 
 **9** Do the phrases below go with *for* or *since*? Write *for* or *since* before each phrase.
-____ three o'clock · ____ a couple of days · ____ an hour · ____ many years · ____ ages · ____ I left school · ____ a long time · ____ last year · ____ we arrived here · ____ Monday
+`____` three o'clock · `____` a couple of days · `____` an hour · `____` many years · `____` ages · `____` I left school · `____` a long time · `____` last year · `____` we arrived here · `____` Monday
 
 **10** Complete the web postings with *for* and *since* and the correct form of the verbs in brackets (present simple, present perfect simple or past simple).
 
 > **Open-plan offices – love them or hate them?**
 >
-> **Posted by Vanya:** I ¹ ____ (work) at this company ² ____ eleven years and I ³ ____ (have) my own office ⁴ ____ last May. Before that I ⁵ ____ (work) in open-plan offices but always wanted a private office. Now I have one and I ⁶ ____ (feel) lonely and bored all day!
+> **Posted by Vanya:** I ¹ `____` (work) at this company ² `____` eleven years and I ³ `____` (have) my own office ⁴ `____` last May. Before that I ⁵ `____` (work) in open-plan offices but always wanted a private office. Now I have one and I ⁶ `____` (feel) lonely and bored all day!
 >
-> **Posted by Loz:** Phones ringing. Emails pinging. Colleagues shouting. It's a nightmare! I ⁷ ____ (not be) able to work properly ⁸ ____ my company decided to put us all together in one big office. The company has saved lots of money, though …
+> **Posted by Loz:** Phones ringing. Emails pinging. Colleagues shouting. It's a nightmare! I ⁷ `____` (not be) able to work properly ⁸ `____` my company decided to put us all together in one big office. The company has saved lots of money, though …
 >
-> **Posted by Yoshi:** Open-plan offices ⁹ ____ (be) unhealthy places. When I worked in an open-plan office I constantly ¹⁰ ____ (get) ill. I now have my own office and I ¹¹ ____ (not have) a cold ¹² ____ ages.
+> **Posted by Yoshi:** Open-plan offices ⁹ `____` (be) unhealthy places. When I worked in an open-plan office I constantly ¹⁰ `____` (get) ill. I now have my own office and I ¹¹ `____` (not have) a cold ¹² `____` ages.
 
 **PRONUNCIATION — *has* and *have***
 
@@ -117,26 +117,26 @@ ____ three o'clock · ____ a couple of days · ____ an hour · ____ many years �
 
 **3** 🎧 12.5 Complete the sentences from the listening with the words in the box. Listen again and check your answers.
 `meetings` `emails` `business` `team (×2)` `presentations` `paperwork` `staff` `enquiries` `clients`
-1. My job is to advise ____ about their advertising campaigns.
-2. I attend five or six ____ a day.
-3. I often have to give ____.
-4. I manage a ____ of fifteen people.
-5. I train kitchen and waiting ____.
-6. I also do a lot of ____.
-7. I work in a ____ of four people.
-8. We run the day-to-day ____ of the court.
-9. We answer phone ____ and deal with ____.
+1. My job is to advise `____` about their advertising campaigns.
+2. I attend five or six `____` a day.
+3. I often have to give `____`.
+4. I manage a `____` of fifteen people.
+5. I train kitchen and waiting `____`.
+6. I also do a lot of `____`.
+7. I work in a `____` of four people.
+8. We run the day-to-day `____` of the court.
+9. We answer phone `____` and deal with `____`.
 
 **4** Match the words and phrases in the boxes to the pairs of verbs below.
 `new staff` `meetings` `reports` `customer enquiries` `a team` `the phone` `clients` `presentations`
-1. employ/recruit, train ____
-2. deal with, answer ____
-3. type up, write ____
-4. organize, attend ____
-5. advise, entertain ____
-6. manage, work in ____
-7. write, give ____
-8. answer, talk on ____
+1. employ/recruit, train `____`
+2. deal with, answer `____`
+3. type up, write `____`
+4. organize, attend `____`
+5. advise, entertain `____`
+6. manage, work in `____`
+7. write, give `____`
+8. answer, talk on `____`
 
 **5a** Work with a partner and discuss the questions.
 1. Which of these activities do you think are most challenging?
@@ -229,10 +229,10 @@ ____ three o'clock · ____ a couple of days · ____ an hour · ____ many years �
 5. They offered me the job. However, *I didn't take it / I took it*.
 
 **2c** Complete the sentences with your own ideas.
-1. I like my job. However, ____.
-2. He ____, even though he couldn't afford it.
-3. She didn't reply to my question. Instead she ____.
-4. We ____, despite the bad weather.
+1. I like my job. However, `____`.
+2. He `____`, even though he couldn't afford it.
+3. She didn't reply to my question. Instead she `____`.
+4. We `____`, despite the bad weather.
 
 **3** Read the stories from a website for people who work in recruitment. Match four of the stories to the pictures.
 [Рисунки: a) кандидат говорит по телефону во время собеседования; b) кандидат пускает бумажный самолётик; c) мужчина снял рубашку — спина в татуировках насекомых; d) кандидат набивает карманы конфетами из вазы]
@@ -276,9 +276,9 @@ f didn't behave seriously enough in his interview
 > - It is also used in fixed phrases, e.g. *in love*.
 
 **7b** Add the highlighted phrases from the stories to the correct place in the mind map.
-- **A Wearing something:** in a suit, dressed in black, ____
-- **B Talking about a profession:** in nursing, in education, ____
-- **C Talking about position in time or place:** in ten minutes, in the distance, ____
+- **A Wearing something:** in a suit, dressed in black, `____`
+- **B Talking about a profession:** in nursing, in education, `____`
+- **C Talking about position in time or place:** in ten minutes, in the distance, `____`
 
 **8** Look at the fixed phrases in **bold** in sentences 1–6. Work out their meaning from the context and match them to the definitions a–f.
 1. He never tidies his desk. It's always **in a mess**.
@@ -297,13 +297,13 @@ f quickly
 
 **9a** Complete the questions with a phrase which includes *in* and a word from the box.
 `charge` `mess` `front` `hurry` `common` `five years' time` `trouble`
-1. Do you feel as if you're always ____?
-2. Do you hate it if your desk is ____?
-3. Have you ever had to speak ____ of a big audience?
-4. Are you ____ of the finances at home?
-5. Were you often ____ at school?
-6. Do you have a lot ____ with your closest friend?
-7. Would you like to live somewhere different ____?
+1. Do you feel as if you're always `____`?
+2. Do you hate it if your desk is `____`?
+3. Have you ever had to speak `____` of a big audience?
+4. Are you `____` of the finances at home?
+5. Were you often `____` at school?
+6. Do you have a lot `____` with your closest friend?
+7. Would you like to live somewhere different `____`?
 
 **9b** Work in a group and ask and answer the questions.
 
@@ -325,20 +325,20 @@ f quickly
 
 > **Curriculum Vitae — Stefan Nielsen** [Фото: молодой мужчина с бородой в пиджаке]
 > NATIONALITY: Danish
-> ¹ ____: 16 December 1989
-> ² ____: san@bluemail.dk
-> **³ ____**
+> ¹ `____`: 16 December 1989
+> ² `____`: san@bluemail.dk
+> **³ `____`**
 > 2009–10 Bachelor of Arts in Business Management
 > 2006–09 Certificate in Fashion Design
-> **⁴ ____**
+> **⁴ `____`**
 > 2014–present Fashion Retail Manager: manage a team of 75, develop marketing strategies, prepare weekly sales reports, develop programmes to improve customer service
 > 2011–13 Assistant Store Manager: interviewed and trained new staff members, worked with Store Manager to choose monthly stock, managed window displays
-> **⁵ ____**
+> **⁵ `____`**
 > Languages: Danish and English
 > Good IT skills and knowledge of latest software systems
-> **⁶ ____**
+> **⁶ `____`**
 > Martial arts, badminton
-> **⁷ ____**
+> **⁷ `____`**
 > Doctor Mikkel Jensen, Copenhagen Business School
 > Astrid Malling, Illum Department Store, Copenhagen
 
@@ -456,12 +456,12 @@ g. She sometimes has to get many people to sign a document.
 ## Review — p. 125
 
 **1a** Complete the sentences with the correct form of the verbs in brackets and your own ideas.
-1. I ____ (live) in my current home since …
-2. I ____ (not have) a cold since …
-3. I ____ (not eat) in a restaurant for …
-4. I ____ (be) … since …
-5. I ____ (know) … for …
-6. I ____ (have) … since …
+1. I `____` (live) in my current home since …
+2. I `____` (not have) a cold since …
+3. I `____` (not eat) in a restaurant for …
+4. I `____` (be) … since …
+5. I `____` (know) … for …
+6. I `____` (have) … since …
 
 **1b** Work with a partner and compare your sentences. Ask extra questions to find out more.
 
@@ -496,11 +496,11 @@ g. She sometimes has to get many people to sign a document.
 
 **6a** Complete the answers to the interview questions with the words in the box. Then match the answers to questions a–e.
 `into` `at` `to` `as` `in`
-1. I've got a university degree ____ law.
-2. I've worked ____ an administrator for six years.
-3. I'm good ____ working in a team.
-4. I find it hard ____ manage my time.
-5. I'd really like to get ____ making children's TV programmes.
+1. I've got a university degree `____` law.
+2. I've worked `____` an administrator for six years.
+3. I'm good `____` working in a team.
+4. I find it hard `____` manage my time.
+5. I'd really like to get `____` making children's TV programmes.
 
 a What is one of your greatest strengths?
 b Do you have any weaknesses?
@@ -544,11 +544,11 @@ We use the present perfect to talk about present situations that started in the 
 | 6 Gazzetta di Mantova | prints newspapers | 1664 |
 
 1. *Sean's Bar has served drinks since 1900.* (example)
-2. ____ almost 1,000 years.
-3. ____ 718.
-4. ____ nine centuries.
-5. ____ 1422.
-6. ____ many years.
+2. `____` almost 1,000 years.
+3. `____` 718.
+4. `____` nine centuries.
+5. `____` 1422.
+6. `____` many years.
 
 **2** Write questions and sentences in the present perfect using *how long, for* or *since*.
 1. you / be / a journalist ? Six months. → *How long have you been a journalist? Six months.* (example)

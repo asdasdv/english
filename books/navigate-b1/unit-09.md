@@ -48,16 +48,16 @@ e Reasons for shaking hands
 
 > **The handshake**
 >
-> **1** ____
+> **1** `____`
 > The handshake goes right back to the 5th century BC. A common theory is that it started as a sign of peace. Men put their right hand forward towards another man and opened it to show they were not holding a knife or other weapon. The men then joined hands and shook them up and down to prove that there were no weapons hiding in their sleeves.
 >
-> **2** ____
+> **2** `____`
 > This action, which began as a simple message of peace, is now used in many situations: we do it when we meet new people and, when we greet friends and colleagues. We do it when we congratulate people – at a graduation ceremony, for example – or when we make friends again after an argument. We do it when we make a business deal. Sports people do it before and after matches. But the message of a handshake is always the same: 'I trust and respect you and we are equal.'
 >
-> **3** ____
+> **3** `____`
 > Handshakes are different around the world. If you plan to do business abroad, you will need to learn the right way to shake hands. If you get it wrong, you might give a bad **impression**. In most western cultures, a strong handshake shows you are confident. If you shake another person's hand lightly and loosely, they will think you are weak, shy or just not interested. Other cultures, however, prefer a gentle handshake. In China or Turkey, for example, if your handshake is too tight and strong, you will seem rude.
 >
-> **4** ____
+> **4** `____`
 > In recent years, the handshake has become less popular in some countries because people worry they might catch **germs** if they shake somebody's hand. A recent study in the USA showed that 40% of the population preferred not to shake hands. Many are choosing a 'safe shake' like touching elbows or bumping fists.
 >
 > ▪ **impression** — feelings or thoughts you have about somebody or something
@@ -79,11 +79,11 @@ e Reasons for shaking hands
 **7** Read the Grammar focus box and complete the rules with the words *might, present simple, first* and *result*.
 
 > **GRAMMAR FOCUS — *if* + present simple + *will/won't/might***
-> - We use *if* + ¹ ____ tense to talk about a possible action or situation and we use *will, won't* or *might* to talk about the ² ____ of the action or situation.
+> - We use *if* + ¹ `____` tense to talk about a possible action or situation and we use *will, won't* or *might* to talk about the ² `____` of the action or situation.
 >   *If your handshake is too strong, you will seem rude.*
 >   *… they might catch an illness if they shake someone's hand.*
-> - The *if* clause can come first or second. If it comes ³ ____, we put a comma after it.
-> - If we are not certain about the result, we can use ⁴ ____ instead of *will/won't*.
+> - The *if* clause can come first or second. If it comes ³ `____`, we put a comma after it.
+> - If we are not certain about the result, we can use ⁴ `____` instead of *will/won't*.
 >
 > → Grammar Reference page 150 (см. ниже)
 
@@ -93,10 +93,10 @@ e Reasons for shaking hands
 > On today's programme, health expert Dr Klaus talks about the health risks of shaking hands and recommends that we greet each other with a fist bump instead.
 >
 > **Tweets**
-> - I've got a better solution. Wash your hands! If you ¹ ____ (keep) your hands clean, you ² ____ (not pass) on germs.
-> - How ridiculous! People ³ ____ (think) you are unfriendly if you ⁴ ____ (refuse) a handshake. Anyway, what's so terrible about getting a cold? If you ⁵ ____ (get) a cold, it ⁶ ____ (not be) the end of the world.
-> - Handshaking is fine. (Trust me, I'm a doctor …) If you ⁷ ____ (not touch) your eyes and nose after a handshake, you very probably ⁸ ____ (not get) ill.
-> - Bumping fists! Seriously? In my country, you ⁹ ____ (look) very silly if you ¹⁰ ____ (do) this.
+> - I've got a better solution. Wash your hands! If you ¹ `____` (keep) your hands clean, you ² `____` (not pass) on germs.
+> - How ridiculous! People ³ `____` (think) you are unfriendly if you ⁴ `____` (refuse) a handshake. Anyway, what's so terrible about getting a cold? If you ⁵ `____` (get) a cold, it ⁶ `____` (not be) the end of the world.
+> - Handshaking is fine. (Trust me, I'm a doctor …) If you ⁷ `____` (not touch) your eyes and nose after a handshake, you very probably ⁸ `____` (not get) ill.
+> - Bumping fists! Seriously? In my country, you ⁹ `____` (look) very silly if you ¹⁰ `____` (do) this.
 
 **9** Which of the tweets do you agree with? Why?
 
@@ -144,12 +144,12 @@ e Reasons for shaking hands
 4. mental health
 
 **4b** Complete the sentences with the words in exercise 4a.
-1. In today's world of escalators and cars we are not as ____ as we were before.
-2. I would like to have a healthier ____ and eat more ____, but I love ____.
-3. Swimming is a great way to improve your ____.
-4. If I don't get enough sunlight, I feel a bit ____.
-5. Last winter she had a long ____.
-6. After work, I like to ____ in front of the TV.
+1. In today's world of escalators and cars we are not as `____` as we were before.
+2. I would like to have a healthier `____` and eat more `____`, but I love `____`.
+3. Swimming is a great way to improve your `____`.
+4. If I don't get enough sunlight, I feel a bit `____`.
+5. Last winter she had a long `____`.
+6. After work, I like to `____` in front of the TV.
 
 **PRONUNCIATION — *eat* and *bread***
 
@@ -226,12 +226,12 @@ c *I'll get back to you as soon as I know.*
 > → Grammar Reference page 151 (см. ниже)
 
 **12** Complete the conversations with the correct form (present simple or *will*) of the verbs in brackets.
-1. A Come on. Let's book this course before I ____ (change) my mind about it.
-   B I promise you, you ____ (enjoy) it when you ____ (get) there.
-2. A Do you think we ____ (do) warm-up exercises before we ____ (start)?
-   B Definitely. If we ____ (not do) any, our muscles ____ (hurt) later.
-3. A I like this Paleo Diet. I think I ____ (continue) with it after the course ____ (finish).
-   B I'm bored with it. As soon as I ____ (leave) here, I'm going to have a big plate of chips.
+1. A Come on. Let's book this course before I `____` (change) my mind about it.
+   B I promise you, you `____` (enjoy) it when you `____` (get) there.
+2. A Do you think we `____` (do) warm-up exercises before we `____` (start)?
+   B Definitely. If we `____` (not do) any, our muscles `____` (hurt) later.
+3. A I like this Paleo Diet. I think I `____` (continue) with it after the course `____` (finish).
+   B I'm bored with it. As soon as I `____` (leave) here, I'm going to have a big plate of chips.
 
 **13** `TASK` Complete the sentences and make them true for you. Then discuss your answers in a group.
 1. Before I get too old …
@@ -263,7 +263,7 @@ c *I'll get back to you as soon as I know.*
 **2a** Read the introduction to a radio programme about social media. Complete the gaps with the correct form of the words in the box.
 `worry` `depend` `consist` `work`
 
-> Ilaria di Genaro is a freelance professional photographer. She's ¹ ____ for newspapers from all around the world and she ² ____ on social media for her job. Last year she started to ³ ____ about spending too much time on it. She realized that her average day ⁴ ____ of checking social media sites up to twelve times an hour.
+> Ilaria di Genaro is a freelance professional photographer. She's ¹ `____` for newspapers from all around the world and she ² `____` on social media for her job. Last year she started to ³ `____` about spending too much time on it. She realized that her average day ⁴ `____` of checking social media sites up to twelve times an hour.
 
 **2b** 🎧 9.5 Listen and check your answers.
 
@@ -274,10 +274,10 @@ c *I'll get back to you as soon as I know.*
 
 **3b** 🎧 9.6 Listen to the second part of the interview with Ilaria. Match the sequencing words in the box to sentences a–d.
 `then` `firstly` `finally` `next`
-a ____ she looked at how she used social media.
-b ____ she thought she had to do something about it.
-c ____ she tried a special app to help her.
-d ____ she decided to give money to charity every time she looked at Facebook or LinkedIn.
+a `____` she looked at how she used social media.
+b `____` she thought she had to do something about it.
+c `____` she tried a special app to help her.
+d `____` she decided to give money to charity every time she looked at Facebook or LinkedIn.
 
 **4** Imagine you want to give up social media. Which three methods that Ilaria tried do you think are easiest and why? Compare your answers with your partner.
 
@@ -294,10 +294,10 @@ d ____ she decided to give money to charity every time she looked at Facebook or
 ### Vocabulary & Speaking — verbs and prepositions
 
 **7a** Complete the sentences from the programme with a suitable preposition.
-1. I work ____ myself.
-2. I depended ____ social media.
-3. I really believed ____ my ability to just stop.
-4. Finally, I thought ____ a good idea.
+1. I work `____` myself.
+2. I depended `____` social media.
+3. I really believed `____` my ability to just stop.
+4. Finally, I thought `____` a good idea.
 
 **7b** Read the information in the Vocabulary focus box about verbs and prepositions.
 
@@ -308,24 +308,24 @@ d ____ she decided to give money to charity every time she looked at Facebook or
 
 **8** Complete the sentences using the correct form of the verbs in the box.
 `believe` `belong` `consist` `depend` `dream` `happen` `think` `work`
-1. I don't ____ in the health benefits of taking exercise.
-2. It's not a good idea to ____ of the future all the time.
-3. I've ____ for six different companies in my life.
-4. Your diet should ____ of proteins, carbohydrates and plenty of fruit and vegetables.
-5. Your success in life does not ____ on other people, but on just you.
-6. You must always look after things that ____ to other people.
-7. Sometimes it's difficult to ____ of the right word in English.
-8. If something good ____ to me, it's because I deserve it.
+1. I don't `____` in the health benefits of taking exercise.
+2. It's not a good idea to `____` of the future all the time.
+3. I've `____` for six different companies in my life.
+4. Your diet should `____` of proteins, carbohydrates and plenty of fruit and vegetables.
+5. Your success in life does not `____` on other people, but on just you.
+6. You must always look after things that `____` to other people.
+7. Sometimes it's difficult to `____` of the right word in English.
+8. If something good `____` to me, it's because I deserve it.
 
 **9a** Add the verbs and prepositions from exercise 8 to the table.
 
 | Verbs | Prepositions |
 |---|---|
-| belong, happen | ¹ ____ |
-| believe | ² ____ |
-| consist, ³ ____, ⁴ ____ | of |
-| depend | ⁵ ____ |
-| work | ⁶ ____ |
+| belong, happen | ¹ `____` |
+| believe | ² `____` |
+| consist, ³ `____`, ⁴ `____` | of |
+| depend | ⁵ `____` |
+| work | ⁶ `____` |
 
 **9b** Discuss the sentences in exercise 8 with your partner. Do you agree? Why/Why not?
 
@@ -558,20 +558,20 @@ d I'll try to do that **if** I can find the time to cook more.
 **2b** Use words from exercise 2a to complete the information about gestures in Spain. Use one of the words twice.
 
 > **Gestures in Spain**
-> In Spain, people normally greet friends with a kiss on the ¹ ____, but in formal situations people shake ² ____.
-> If you agree, you nod your ³ ____, but if you disagree, you shake it from side to side and you can make a 'click' noise with your ⁴ ____.
-> To show something is expensive or that someone has a lot of money, you rub your fingers and ⁵ ____ together.
-> As in many other countries, in Spain it's rude to put your ⁶ ____ on the table during a meal. If you're in a restaurant and you want the waiter to bring the bill, you lift your ⁷ ____ and pretend to sign in the air.
+> In Spain, people normally greet friends with a kiss on the ¹ `____`, but in formal situations people shake ² `____`.
+> If you agree, you nod your ³ `____`, but if you disagree, you shake it from side to side and you can make a 'click' noise with your ⁴ `____`.
+> To show something is expensive or that someone has a lot of money, you rub your fingers and ⁵ `____` together.
+> As in many other countries, in Spain it's rude to put your ⁶ `____` on the table during a meal. If you're in a restaurant and you want the waiter to bring the bill, you lift your ⁷ `____` and pretend to sign in the air.
 
 **2c** Work in a group. What gestures are used in your country? Write a short guide about gestures for visitors to your country.
 
 **3a** Complete these phrases about health and fitness.
-1. gentle e____ (noun)
-2. s____ levels (noun)
-3. junk f____ (noun)
-4. k____ fit (verb)
-5. n____ food (adjective)
-6. h____ diet (adjective)
+1. gentle `e____` (noun)
+2. `s____` levels (noun)
+3. junk `f____` (noun)
+4. `k____` fit (verb)
+5. `n____` food (adjective)
+6. `h____` diet (adjective)
 
 **3b** Write three sentences about yourself using phrases from exercise 3a. Then compare your sentences with a partner.
 
@@ -646,13 +646,13 @@ The structure *if* + present tense + *will* is often called 'the first condition
 7. Stephen / meet / me at the airport / I / ask him
 
 **3** Complete the sentences with *will, won't, don't, might (not)*, or (–).
-1. If you ____ smile at someone on a train, they might talk to you.
-2. If you ____ talk to people, you definitely ____ make any friends.
-3. If you ____ come to dinner, I ____ introduce you to Edward, I promise.
-4. You ____ know what to do if you ____ ask.
-5. My auntie ____ be really, really happy if I ____ call her on her birthday.
-6. I have a good idea. If you ____ wear something green, we ____ recognize you!
-7. She ____ come to the party if her ex-boyfriend is there.
+1. If you `____` smile at someone on a train, they might talk to you.
+2. If you `____` talk to people, you definitely `____` make any friends.
+3. If you `____` come to dinner, I `____` introduce you to Edward, I promise.
+4. You `____` know what to do if you `____` ask.
+5. My auntie `____` be really, really happy if I `____` call her on her birthday.
+6. I have a good idea. If you `____` wear something green, we `____` recognize you!
+7. She `____` come to the party if her ex-boyfriend is there.
 
 ### 9.2 Present tenses in future time clauses
 
@@ -680,7 +680,7 @@ The structure *if* + present tense + *will* is often called 'the first condition
 7. It'll be dark soon. We'll have to return to camp we reach the mountain top.
 
 **2** Complete the advertisement with the words in brackets in the correct form.
-> After you ¹ *get off* (get off) the bus at Monkey River Village, you ² ____ (travel) up the river for five to six kilometres: you'll see iguanas on the tree branches and crocodiles by the river. As soon as the boat ³ ____ (reach) the jungle trail, you ⁴ ____ (walk) into the jungle to look for Howler monkeys. Cover your ears when you ⁵ ____ (hear) them – their loud calls can be heard for over two kilometres! Before you ⁶ ____ (leave), you ⁷ ____ (have) the opportunity to swim in the river. As soon as the group ⁸ ____ (be) dry and ready to go, we ⁹ ____ (return) to the village for a healthy Belizean dish at a local restaurant.
+> After you ¹ *get off* (get off) the bus at Monkey River Village, you ² `____` (travel) up the river for five to six kilometres: you'll see iguanas on the tree branches and crocodiles by the river. As soon as the boat ³ `____` (reach) the jungle trail, you ⁴ `____` (walk) into the jungle to look for Howler monkeys. Cover your ears when you ⁵ `____` (hear) them – their loud calls can be heard for over two kilometres! Before you ⁶ `____` (leave), you ⁷ `____` (have) the opportunity to swim in the river. As soon as the group ⁸ `____` (be) dry and ready to go, we ⁹ `____` (return) to the village for a healthy Belizean dish at a local restaurant.
 
 **3** Rewrite the two sentences as one with the words in brackets.
 1. You're going to the countryside. You'll feel better. (when) → *You'll feel better when you go to the countryside.* (example)
