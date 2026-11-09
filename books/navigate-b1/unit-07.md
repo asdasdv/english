@@ -18,7 +18,7 @@
 3. How often do you use public transport?
 
 **2** 🎧 7.1 Listen to three people talking about transport. Which type of transport does each person prefer to use?
-1 Kazimierz ____ 2 Elise ____ 3 Aldo ____
+1 Kazimierz `____` 2 Elise `____` 3 Aldo `____`
 
 **3** Look at these sentences from the listening and match the words and phrases in **bold** to their meanings a–l.
 1. **Public transport** is good, but it gets very **crowded**.
@@ -66,11 +66,11 @@ l money that you pay for a journey
 > [Фото: обтекаемый скоростной поезд Maglev (Шанхай); схема — поезд над путём, магниты: magnet, guidance magnet, support magnet, track]
 
 **6** Read the article again and complete the sentences with one or two words.
-1. Maglev trains can float because ____ raise them up above the tracks.
-2. Because Maglev trains have no wheels, the journey is ____ and ____ than on other trains.
-3. Maglev trains cause less ____ than other trains because they don't burn fuel.
-4. At present it takes ____ to travel from Tokyo to Nagoya.
-5. The big disadvantage of Maglev trains is the high cost of building ____.
+1. Maglev trains can float because `____` raise them up above the tracks.
+2. Because Maglev trains have no wheels, the journey is `____` and `____` than on other trains.
+3. Maglev trains cause less `____` than other trains because they don't burn fuel.
+4. At present it takes `____` to travel from Tokyo to Nagoya.
+5. The big disadvantage of Maglev trains is the high cost of building `____`.
 
 **7a** Look at these three sentences from the article. Which ones make a strong prediction about the future? Which one makes a prediction which is less sure?
 1. Trains will go from Tokyo to Nagoya in 40 minutes.
@@ -92,14 +92,14 @@ l money that you pay for a journey
 > → Grammar Reference page 146 (см. ниже)
 
 **8** Complete the conversations with *will, won't, might* or *might not* and the verb in brackets.
-1. A The train looks very crowded. We ____ (get) seats.
-   B Don't worry. We ____ (have to) stand. I've already reserved seats.
-2. A How ____ you ____ (get) to the airport?
-   B I haven't decided yet. I ____ (take) a taxi or I ____ (go) by bus.
-3. A Do you think Martin ____ (come) to the meeting?
-   B Yes, but he's stuck in a traffic jam so he ____ probably ____ (arrive) late.
-4. A I've got two euros. I hope the bus fare ____ (cost) more than that.
-   B I'm not sure. It ____ (be) more. I'll pay the extra money if it is.
+1. A The train looks very crowded. We `____` (get) seats.
+   B Don't worry. We `____` (have to) stand. I've already reserved seats.
+2. A How `____` you `____` (get) to the airport?
+   B I haven't decided yet. I `____` (take) a taxi or I `____` (go) by bus.
+3. A Do you think Martin `____` (come) to the meeting?
+   B Yes, but he's stuck in a traffic jam so he `____` probably `____` (arrive) late.
+4. A I've got two euros. I hope the bus fare `____` (cost) more than that.
+   B I'm not sure. It `____` (be) more. I'll pay the extra money if it is.
 
 **9a** `TASK` Work in a group and look at these predictions about transport in the future. How likely are they to happen? When might they happen?
 1. People will go on holiday to space.
@@ -176,21 +176,21 @@ l money that you pay for a journey
 
 **9** 🎧 7.5 Complete the sentences from the podcast with the words from the box. Then listen and check your answers.
 `something` `everyone` `somewhere` `everywhere` `nobody` `anything` `everything`
-1. Manga cafés are a good choice if you're looking for ____ cheap to spend the night.
-2. Manga cafés are ____ in Japan.
-3. You have to try ____ once!
-4. I haven't seen ____ like this before!
-5. ____'s serving food – but if I need ____ to eat there are loads of vending machines.
-6. ____ leaves their shoes outside the room.
+1. Manga cafés are a good choice if you're looking for `____` cheap to spend the night.
+2. Manga cafés are `____` in Japan.
+3. You have to try `____` once!
+4. I haven't seen `____` like this before!
+5. `____'s` serving food – but if I need `____` to eat there are loads of vending machines.
+6. `____` leaves their shoes outside the room.
 
 **10** Study the sentences in exercise 9 and complete the rules in the Grammar focus box with the words *affirmative* and *negative*.
 
 > **GRAMMAR FOCUS — *something, anyone, everybody, nowhere*, etc.**
-> - We use *somebody/one, something, somewhere, everybody/one, everything, everywhere* in ¹ ____ sentences.
+> - We use *somebody/one, something, somewhere, everybody/one, everything, everywhere* in ¹ `____` sentences.
 >   *I need something to eat. Everyone leaves their shoes outside.*
-> - We use *anybody/one, anything, anywhere* in ² ____ sentences and questions.
+> - We use *anybody/one, anything, anywhere* in ² `____` sentences and questions.
 >   *I haven't seen anything like this before.* NOT ~~I've haven't seen nothing like this before.~~
-> - *Nothing, nowhere* and *nobody/one* have a negative meaning, but the verb is in the ³ ____ form.
+> - *Nothing, nowhere* and *nobody/one* have a negative meaning, but the verb is in the ³ `____` form.
 >   *Nobody's serving food.* NOT ~~Nobody's not serving food.~~
 > - After these pronouns we often use adjectives, e.g. *something new*, infinitives, e.g. *somewhere to stay*, and relative clauses, e.g. *someone who …*
 >
@@ -207,11 +207,11 @@ l money that you pay for a journey
 > **Where in the world am I?**
 >
 > **City 1** [Фото: велосипеды на мосту через канал, старые узкие дома вдоль воды]
-> I'm in a famous city, the capital of a European country. ¹ ____body goes around by bicycle. There are canals ² every____. It's ³ ____where where you can visit interesting museums. This is a great place for ⁴ some____ who likes eating pancakes.
+> I'm in a famous city, the capital of a European country. ¹ `____body` goes around by bicycle. There are canals ² `every____`. It's ³ `____where` where you can visit interesting museums. This is a great place for ⁴ `some____` who likes eating pancakes.
 > → Where am I?
 >
 > **City 2** [Фото: голубой американский автомобиль 1950-х на узкой улице со старыми колониальными домами]
-> I'm in a capital city. I can see 1950s cars ⁵ ____where. ⁶ Every____ knows how to dance salsa. It's ⁷ some____ where cigars and rum are made. In the past ⁸ ____body from the USA could travel here.
+> I'm in a capital city. I can see 1950s cars ⁵ `____where`. ⁶ `Every____` knows how to dance salsa. It's ⁷ `some____` where cigars and rum are made. In the past ⁸ `____body` from the USA could travel here.
 > → Where am I?
 
 **12b** Compare your ideas with a partner and check the answers on page 128.
@@ -308,14 +308,14 @@ b I'm *disappointed* because I want to explore.
 
 **9** Complete the sentences with the correct form of the adjectives in the box.
 `amaz-` `bor-` `confus-` `disappoint-` `embarrass-` `excit-` `frighten-` `relax-`
-1. I was so ____ when I forgot Eva's name! I went red.
-2. You were lost and it was dark. I can understand why you were ____.
-3. It was a very ____ race – we were jumping up and down.
-4. The lessons are always the same, so the students get rather ____.
-5. It was very ____ to lie next to the swimming pool and have a drink.
-6. Tim was ____ when he saw he only got 65% in the exam – he was expecting 75% or better.
-7. Her directions to the town were a bit ____. We couldn't understand if we had to turn left or right.
-8. Marie was ____ when her dog turned up at her house after six months away.
+1. I was so `____` when I forgot Eva's name! I went red.
+2. You were lost and it was dark. I can understand why you were `____`.
+3. It was a very `____` race – we were jumping up and down.
+4. The lessons are always the same, so the students get rather `____`.
+5. It was very `____` to lie next to the swimming pool and have a drink.
+6. Tim was `____` when he saw he only got 65% in the exam – he was expecting 75% or better.
+7. Her directions to the town were a bit `____`. We couldn't understand if we had to turn left or right.
+8. Marie was `____` when her dog turned up at her house after six months away.
 
 **10a** Write four sentences with *-ing* adjectives and four sentences with *-ed* adjectives.
 
@@ -529,14 +529,14 @@ g. By *2015 / 2050*, China will have almost half the world's metro lines.
 **5b** Complete the sentences with your own ideas.
 
 **6** 🎧 7.8 Complete this conversation at a hotel reception. Then listen and check your answers.
-A I'd ¹ ____ to check in, please. The name's Samson.
-B OK, Mr Samson, that's a single room for two nights. Could you ² ____ in the registration ³ ____, please?
-A Of course. Is Wi-Fi ⁴ ____ in the room?
-B Yes, but there's a small ⁵ ____ for it.
-A I see. And what time is ⁶ ____?
+A I'd ¹ `____` to check in, please. The name's Samson.
+B OK, Mr Samson, that's a single room for two nights. Could you ² `____` in the registration ³ `____`, please?
+A Of course. Is Wi-Fi ⁴ `____` in the room?
+B Yes, but there's a small ⁵ `____` for it.
+A I see. And what time is ⁶ `____`?
 B You have to leave your room by 11.00 a.m.
 A OK, great.
-B Room 604. I'll get ⁷ ____ to help you with your bags.
+B Room 604. I'll get ⁷ `____` to help you with your bags.
 
 ---
 
@@ -564,11 +564,11 @@ B Room 604. I'll get ⁷ ____ to help you with your bags.
 **1** Complete the sentences with the correct form of *will*.
 > People are searching for a greener form of air transport. Some experts think large balloons that can carry people, called 'airships', are a solution. Here are some recent predictions.
 > - Airships land and take off straight up from the ground so they ¹ *will carry* (example) people and things to places with no airports, like the Arctic.
-> - They are comfortable and quiet so airships ² ____ (be/probably) popular for luxury travel.
-> - Airships are very slow so planes ³ ____ (not disappear).
-> - Airships can carry things across short distances so ⁴ ____ (transport) cars across water, like ferries.
-> - Airships travel at 100 mph so it ⁵ ____ (take) a whole day to travel from New York to Los Angeles.
-> - They can only carry 12 people so trips ⁶ ____ (not be/probably) cheap.
+> - They are comfortable and quiet so airships ² `____` (be/probably) popular for luxury travel.
+> - Airships are very slow so planes ³ `____` (not disappear).
+> - Airships can carry things across short distances so ⁴ `____` (transport) cars across water, like ferries.
+> - Airships travel at 100 mph so it ⁵ `____` (take) a whole day to travel from New York to Los Angeles.
+> - They can only carry 12 people so trips ⁶ `____` (not be/probably) cheap.
 
 **2** Write the sentences with *might* or *might not*.
 1. we / use / flying cars one day (+) → *We might use flying cars one day.* (example)
@@ -632,7 +632,7 @@ B Room 604. I'll get ⁷ ____ to help you with your bags.
 8. We can't buy <u>a thing that's</u> big because we can't carry it home.
 
 **3** Complete the text with words starting with *some-, any-, no-* or *every-*.
-> The *Hans Brinker* is a hotel in Amsterdam for people who need ¹ *somewhere* (example) cheap to stay, but it's not a normal hotel. The owners of the *Hans Brinker* say that their hotel is the worst hotel in the world! In their funny advertisements they say there isn't ² ____thing/where good about their hotel: in the rooms there's ³ ____thing/where to eat or drink, or do; there's ⁴ ____where to put your clothes (apart from a small locker) and there's ⁵ ____one to deal with your problems at reception. But does every ⁶ ____ who goes there agree? No, they don't. Guests say that the place is fun and friendly, and it has a great, central location – you can travel ⁷ ____where in Amsterdam very easily. Most agree there's ⁸ ____thing like it.
+> The *Hans Brinker* is a hotel in Amsterdam for people who need ¹ *somewhere* (example) cheap to stay, but it's not a normal hotel. The owners of the *Hans Brinker* say that their hotel is the worst hotel in the world! In their funny advertisements they say there isn't ² `____thing`/where good about their hotel: in the rooms there's ³ `____thing`/where to eat or drink, or do; there's ⁴ `____where` to put your clothes (apart from a small locker) and there's ⁵ `____one` to deal with your problems at reception. But does every ⁶ `____` who goes there agree? No, they don't. Guests say that the place is fun and friendly, and it has a great, central location – you can travel ⁷ `____where` in Amsterdam very easily. Most agree there's ⁸ `____thing` like it.
 
 ---
 
