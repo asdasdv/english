@@ -18,7 +18,7 @@
 | 4 | Changes and challenges | 36–45 | [unit-04.md](unit-04.md) | [x] | [x] | [x] | [x] | [x] |
 | 5 | Stuff and things | 46–55 | [unit-05.md](unit-05.md) | [x] | [x] | [x] | [x] | [x] |
 | 6 | People | 56–65 | [unit-06.md](unit-06.md) | [x] | [x] | [x] | [x] | [x] |
-| 7 | Travel | 66–75 | [unit-07.md](unit-07.md) | [x] | [~] | [ ] | [ ] | [ ] |
+| 7 | Travel | 66–75 | [unit-07.md](unit-07.md) | [x] | [x] | [~] | [ ] | [ ] |
 | 8 | Language and learning | 76–85 | [unit-08.md](unit-08.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 9 | Body and mind | 86–95 | [unit-09.md](unit-09.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 10 | Food | 96–105 | [unit-10.md](unit-10.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
@@ -142,13 +142,13 @@
 | 7.2 | 69 | 9 | grammar, gap fill (7.5) | [x] |
 | 7.2 | 69 | 10 | grammar focus | [x] |
 | 7.2 | 69 | 11 | grammar, choose | [x] |
-| 7.2 | 69 | 12a | quiz, gap fill (2 cities) | [~] City 1 ✓ 3/4, City 2 ⏳ |
-| 7.2 | 69 | 12b | check answers (p. 128) | [ ] |
-| 7.2 | 69 | 13a | TASK writing | [ ] |
-| 7.2 | 69 | 13b | speaking | [ ] |
-| 7.3 | 70 | 1a–c | map, speaking | [ ] |
-| 7.3 | 70 | 2a–b | paraphrasing | [ ] |
-| 7.3 | 70 | 3a–b | reading | [ ] |
+| 7.2 | 69 | 12a | quiz, gap fill (2 cities) | [x] City 1 3/4, City 2 2/4 |
+| 7.2 | 69 | 12b | check answers (p. 128) | [x] |
+| 7.2 | 69 | 13a | TASK writing | [x] Hong Kong |
+| 7.2 | 69 | 13b | speaking | [x] |
+| 7.3 | 70 | 1a–c | map, speaking | [x] 1a 5/5, 1b пропущено, 1c ✓ |
+| 7.3 | 70 | 2a–b | paraphrasing | [x] 2b 4/4 |
+| 7.3 | 70 | 3a–b | reading | [~] 3a ✓, 3b ⏳ (абз. 1–3 показаны) |
 | 7.3 | 71 | 4 | reading, reference | [ ] |
 | 7.3 | 71 | 5 | reading, paraphrasing | [ ] |
 | 7.3 | 71 | 6 | speaking | [ ] |
