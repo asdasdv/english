@@ -18,7 +18,7 @@
 | 4 | Changes and challenges | 36–45 | [unit-04.md](unit-04.md) | [x] | [x] | [x] | [x] | [x] |
 | 5 | Stuff and things | 46–55 | [unit-05.md](unit-05.md) | [x] | [x] | [x] | [x] | [x] |
 | 6 | People | 56–65 | [unit-06.md](unit-06.md) | [x] | [x] | [x] | [x] | [x] |
-| 7 | Travel | 66–75 | [unit-07.md](unit-07.md) | [x] | [x] | [~] | [ ] | [ ] |
+| 7 | Travel | 66–75 | [unit-07.md](unit-07.md) | [x] | [x] | [x] | [~] | [ ] |
 | 8 | Language and learning | 76–85 | [unit-08.md](unit-08.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 9 | Body and mind | 86–95 | [unit-09.md](unit-09.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 10 | Food | 96–105 | [unit-10.md](unit-10.md) | [ ] | [ ] | [ ] | [ ] | [ ] |
@@ -148,16 +148,16 @@
 | 7.2 | 69 | 13b | speaking | [x] |
 | 7.3 | 70 | 1a–c | map, speaking | [x] 1a 5/5, 1b пропущено, 1c ✓ |
 | 7.3 | 70 | 2a–b | paraphrasing | [x] 2b 4/4 |
-| 7.3 | 70 | 3a–b | reading | [~] 3a ✓, 3b ⏳ (абз. 1–3 показаны) |
-| 7.3 | 71 | 4 | reading, reference | [ ] |
-| 7.3 | 71 | 5 | reading, paraphrasing | [ ] |
-| 7.3 | 71 | 6 | speaking | [ ] |
-| 7.3 | 71 | 7a–b | vocabulary focus | [ ] |
-| 7.3 | 71 | 8 | -ed/-ing, choose | [ ] |
-| 7.3 | 71 | 9 | -ed/-ing, gap fill | [ ] |
-| 7.3 | 71 | 10a–b | writing, speaking | [ ] |
-| 7.4 | 72 | 1 | speaking | [ ] |
-| 7.4 | 72 | 2a–b | listening (7.6) | [ ] |
+| 7.3 | 70 | 3a–b | reading | [x] 3a ✓, 3b 3/6 |
+| 7.3 | 71 | 4 | reading, reference | [x] 1.5/4 |
+| 7.3 | 71 | 5 | reading, paraphrasing | [x] пропущено |
+| 7.3 | 71 | 6 | speaking | [x] пропущено |
+| 7.3 | 71 | 7a–b | vocabulary focus | [x] 7a 2/2, 7b 2/2 |
+| 7.3 | 71 | 8 | -ed/-ing, choose | [x] 4/5 |
+| 7.3 | 71 | 9 | -ed/-ing, gap fill | [x] 7/8 |
+| 7.3 | 71 | 10a–b | writing, speaking | [x] 10a 3/4 partial, 10b 1/2 |
+| 7.4 | 72 | 1 | speaking | [x] |
+| 7.4 | 72 | 2a–b | listening (7.6) | [~] 2a 2/4 partial |
 | 7.4 | 72 | 3 | listening (7.6), matching | [ ] |
 | 7.4 | 72 | 4 | pronunciation (7.7) | [ ] |
 | 7.4 | 72 | 5 | practise dialogues | [ ] |

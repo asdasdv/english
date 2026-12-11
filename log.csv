@@ -23,3 +23,6 @@ date,book,unit,lesson,page,exercise,part,score,status,ai,notes
 2026-11-30,navigate-b1,7,7.3,70,8,,4/5,completed,claude,"ошибка: I was fascinating → fascinated"
 2026-12-09,navigate-b1,7,7.3,71,9,,7/8,completed,muse,"все формы выбраны верно; ошибка в написании embarrassed"
 2026-12-09,navigate-b1,7,7.3,71,10a,,3/4,partial,muse,"перевод 3/4; ошибка: disappointed about he results -> disappointed by the result; в N3 нет -ed/-ing прилагательного; дано 4 предложения вместо 8"
+2026-12-09,navigate-b1,7,7.3,71,10b,,1/2,completed,muse,"amazing ok; confusing -> confusing (instructions = thing); annoyed - otvet dal Muse"
+2026-12-09,navigate-b1,7,7.4,72,1,,,completed,muse,"prefers hostel if walking all day, otherwise hotel; important: cost, location; unimportant: Wi-Fi, parking, gym/pool; errors: prefer stay -> prefer to stay, want be -> want to be, waste time for -> on the road, cause -> because"
+2026-12-09,navigate-b1,7,7.4,72,2a,,2/4,partial,muse,"questions: What time is checkout? What is the Wi-Fi password?; missing breakfast, luggage"
